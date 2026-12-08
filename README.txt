@@ -165,11 +165,12 @@ document.getElementById('sendEmail').addEventListener('click',()=>{
  document.getElementById('formStatus').textContent='Your email is ready. Review it and tap Send in your email app.';
  emailEnquiry(text);
 });
-document.getElementById('contactMethod').addEventListener('change',function(){
- if(this.value==='both'){
-  document.getElementById('formStatus').style.display='block';
-  document.getElementById('formStatus').textContent='Choose the contact method you prefer: direct phone call, WhatsApp message, or email.';
- }
+
+document.getElementById('sendEmail').addEventListener('click',()=>{
+ const text=getEnquiry();if(!text)return;
+ document.getElementById('formStatus').style.display='block';
+ document.getElementById('formStatus').textContent='Your email is ready. Review it and tap Send in your email app.';
+ emailEnquiry(text);
 });
 </script>
 </body>
