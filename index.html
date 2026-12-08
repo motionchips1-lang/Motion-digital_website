@@ -931,5 +931,262 @@ window.location.href = url;
 
 </script>
 
+<!-- MOTION DIGITAL & ACCOUNTS SERVICES CHATBOT -->
+
+<style>
+#motion-chat-button {
+  position: fixed;
+  bottom: 22px;
+  right: 20px;
+  width: 62px;
+  height: 62px;
+  border: none;
+  border-radius: 50%;
+  background: #087b55;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+  z-index: 99999;
+  box-shadow: 0 4px 15px #0004;
+}
+
+#motion-chat-window {
+  display: none;
+  position: fixed;
+  bottom: 96px;
+  right: 20px;
+  width: 340px;
+  max-width: calc(100vw - 30px);
+  height: 460px;
+  max-height: 70vh;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 30px #0004;
+  z-index: 99999;
+  font-family: Arial, sans-serif;
+}
+
+#motion-chat-header {
+  background: #087b55;
+  color: white;
+  padding: 17px;
+  font-weight: bold;
+}
+
+#motion-chat-header small {
+  display: block;
+  font-weight: normal;
+  margin-top: 5px;
+}
+
+#motion-chat-messages {
+  height: 320px;
+  max-height: calc(70vh - 140px);
+  overflow-y: auto;
+  padding: 14px;
+  background: #f5f7f6;
+}
+
+.motion-message {
+  padding: 10px 13px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 85%;
+  overflow-wrap: anywhere;
+}
+
+.motion-bot {
+  background: white;
+  color: #222;
+  border: 1px solid #ddd;
+}
+
+.motion-user {
+  background: #087b55;
+  color: white;
+  margin-left: auto;
+}
+
+#motion-chat-input-area {
+  display: flex;
+  padding: 10px;
+  gap: 7px;
+  border-top: 1px solid #ddd;
+}
+
+#motion-chat-input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 11px;
+  outline: none;
+}
+
+#motion-chat-send {
+  background: #087b55;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.motion-chat-options button {
+  display: block;
+  width: 100%;
+  margin-top: 7px;
+  padding: 9px;
+  background: white;
+  border: 1px solid #087b55;
+  color: #087b55;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+}
+</style>
+
+<button id="motion-chat-button" aria-label="Open chat"
+ onclick="motionToggleChat()">💬</button>
+
+<div id="motion-chat-window">
+  <div id="motion-chat-header">
+    Motion Digital & Accounts Services
+    <small>Online assistance • Welcome!</small>
+  </div>
+
+  <div id="motion-chat-messages">
+    <div class="motion-message motion-bot">
+      Hello! 👋 Welcome to Motion Digital & Accounts Services.
+      How can we assist you today?
+    </div>
+
+    <div class="motion-chat-options" id="motion-chat-options">
+      <button onclick="motionQuickReply('What services do you offer?')">
+        Our services
+      </button>
+      <button onclick="motionQuickReply('How much do your services cost?')">
+        Prices and quotations
+      </button>
+      <button onclick="motionQuickReply('How can I make an enquiry?')">
+        Make an enquiry
+      </button>
+      <button onclick="motionQuickReply('How can I contact you?')">
+        Contact information
+      </button>
+    </div>
+  </div>
+
+  <div id="motion-chat-input-area">
+    <input id="motion-chat-input"
+      type="text"
+      placeholder="Type your message..."
+      onkeydown="if(event.key==='Enter') motionSendMessage()">
+
+    <button id="motion-chat-send"
+      onclick="motionSendMessage()">Send</button>
+  </div>
+</div>
+
+<script>
+function motionToggleChat() {
+  const chat = document.getElementById("motion-chat-window");
+  chat.style.display =
+    chat.style.display === "block" ? "none" : "block";
+}
+
+function motionAddMessage(message, sender) {
+  const messages = document.getElementById("motion-chat-messages");
+  const div = document.createElement("div");
+
+  div.className = "motion-message " +
+    (sender === "user" ? "motion-user" : "motion-bot");
+
+  div.textContent = message;
+  messages.appendChild(div);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function motionQuickReply(message) {
+  document.getElementById("motion-chat-options").style.display = "none";
+  motionAddMessage(message, "user");
+  motionBotReply(message);
+}
+
+function motionBotReply(message) {
+  const text = message.toLowerCase();
+  let reply = "";
+
+  if (text.includes("service") || text.includes("offer")) {
+    reply = "We provide digital, documentation and accounts-related services. Please tell us which particular service you need so our team can assist you.";
+  }
+
+  else if (text.includes("price") || text.includes("cost") ||
+           text.includes("quotation")) {
+    reply = "Our prices depend on the service requested. Please describe what you need and our team can provide a quotation.";
+  }
+
+  else if (text.includes("enquiry") || text.includes("help") ||
+           text.includes("assistance")) {
+    reply = "We would be happy to assist! Please explain your requirements or contact us through WhatsApp.";
+  }
+
+  else if (text.includes("contact") || text.includes("whatsapp") ||
+           text.includes("phone")) {
+    reply = "You can contact our team directly through WhatsApp or use the contact options on our website.";
+  }
+
+  else if (text.includes("hello") || text.includes("hi") ||
+           text.includes("good morning") ||
+           text.includes("good afternoon")) {
+    reply = "Hello! Welcome. How may Motion Digital & Accounts Services assist you today?";
+  }
+
+  else if (text.includes("thank")) {
+    reply = "You're most welcome! Thank you for choosing our services.";
+  }
+
+  else {
+    reply = "Thank you for your message. For more detailed assistance, please contact our team directly through WhatsApp.";
+  }
+
+  setTimeout(function() {
+    motionAddMessage(reply, "bot");
+
+    const messages = document.getElementById("motion-chat-messages");
+
+    const link = document.createElement("a");
+    link.href = "https://wa.me/263788915666";
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.textContent = "Chat with us on WhatsApp";
+    link.style.cssText =
+      "display:inline-block;background:#087b55;color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:13px;margin-bottom:12px;";
+
+    messages.appendChild(link);
+    messages.scrollTop = messages.scrollHeight;
+  }, 500);
+}
+
+function motionSendMessage() {
+  const input = document.getElementById("motion-chat-input");
+  const message = input.value.trim();
+
+  if (!message) return;
+
+  document.getElementById("motion-chat-options").style.display = "none";
+
+  motionAddMessage(message, "user");
+  input.value = "";
+  motionBotReply(message);
+}
+</script>
+
+<!-- END MOTION CHATBOT -->
+</body>
+
 </body>
 </html>
