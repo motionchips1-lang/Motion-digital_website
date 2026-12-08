@@ -114,9 +114,17 @@ footer{background:#071326;color:#c5d0df;padding:25px 0;font-size:13px}footer .fo
 <div><label for="message">How can we help?</label><textarea id="message" name="message" required placeholder="Briefly describe what you need..."></textarea></div>
 <div><label for="contactMethod">How would you like to send your enquiry?</label><select id="contactMethod" name="contactMethod"><option value="both">WhatsApp and Email</option><option value="whatsapp">WhatsApp only</option><option value="email">Email only</option></select></div>
 <div class="contact-actions">
-<button class="btn btn-call" type="button" id="sendCall">Direct call / Dial pad</button>
-<button class="btn btn-whatsapp" type="button" id="sendWhatsApp">Send via WhatsApp</button>
-<button class="btn btn-email" type="button" id="sendEmail">Send via Email</button>
+
+<div class="contact-actions contact-actions-stacked">
+
+<button class="btn btn-gold" type="button" id="sendCall">Send enquiry via Direct Call</button>
+
+<button class="btn btn-gold" type="button" id="sendWhatsApp">Send enquiry via WhatsApp</button>
+
+<button class="btn btn-gold" type="button" id="sendEmail">Send enquiry via Email</button>
+
+</div>
+
 </div>
 <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
 <p class="small">WhatsApp opens a prepared message. Email opens your email app with the enquiry ready to send. Choosing both opens both apps. This website does not store enquiries or send emails automatically.</p>
