@@ -20,3 +20,4 @@ FREE PUBLISHING OPTION (GitHub Pages)
 
 The website is a static site. The enquiry form opens WhatsApp with a pre-filled message; it does not collect or store customer data on a server.
 Before publishing, confirm all prices, service scope and contact details. This website does not imply statutory audit or regulated assurance services.
+Updated website contact section to include WhatsApp and Email enquiry options, improved customer communication, and enhanced contact accessibility for Motion Digital & Accounts Services.
