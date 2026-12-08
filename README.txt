@@ -18,6 +18,6 @@ FREE PUBLISHING OPTION (GitHub Pages)
 6. Choose the main branch and /(root), then Save.
 7. GitHub will provide a free public website address after deployment.
 
-The website is a static site. The enquiry form opens WhatsApp with a pre-filled message; it does not collect or store customer data on a server.
+The website is a static site. The enquiry form opens WhatsApp and Email with a pre-filled message; it does not collect or store customer data on a server.
 Before publishing, confirm all prices, service scope and contact details. This website does not imply statutory audit or regulated assurance services.
 Updated website contact section to include WhatsApp and Email enquiry options, improved customer communication, and enhanced contact accessibility for Motion Digital & Accounts Services.
