@@ -165,13 +165,18 @@ document.getElementById('sendEmail').addEventListener('click',()=>{
  document.getElementById('formStatus').textContent='Your email is ready. Review it and tap Send in your email app.';
  emailEnquiry(text);
 });
+<button class="btn btn-gold" type="button" id="sendCall">Send enquiry via Direct Call</button>
 
+<button class="btn btn-gold" type="button" id="sendWhatsApp">Send enquiry via WhatsApp</button>
+
+<button class="btn btn-gold" type="button" id="sendEmail">Send enquiry via Email</button>
 document.getElementById('sendEmail').addEventListener('click',()=>{
  const text=getEnquiry();if(!text)return;
  document.getElementById('formStatus').style.display='block';
  document.getElementById('formStatus').textContent='Your email is ready. Review it and tap Send in your email app.';
  emailEnquiry(text);
 });
+
 </script>
 </body>
 </html>
