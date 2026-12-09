@@ -4,476 +4,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Motion Digital & Accounts Services in Mutare, Zimbabwe. Document support, CV services, research guidance, bookkeeping and business administration.">
+<meta name="description" content="Motion Digital & Accounts Services in Mutare, Zimbabwe.">
 <meta name="theme-color" content="#0b1b35">
-<title>Motion Digital & Accounts Services | Mutare, Zimbabwe</title>
+<title>Motion Digital & Accounts Services | Mutare</title>
 
 <style>
-:root{
---navy:#0b1b35;
---navy2:#142b4e;
---gold:#d6ad55;
---cream:#f7f8fb;
---ink:#17243a;
---muted:#64748b;
---white:#fff
+:root {
+ --navy:#0b1b35;
+ --navy2:#142b4e;
+ --gold:#d6ad55;
+ --cream:#f7f8fb;
+ --ink:#17243a;
+ --muted:#64748b;
 }
-
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-margin:0;
-font-family:Arial,Helvetica,sans-serif;
-color:var(--ink);
-line-height:1.6;
-background:#fff
-}
-
-a{color:inherit;text-decoration:none}
+body{margin:0;font-family:Arial,sans-serif;color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
 .container{width:min(1120px,92%);margin:auto}
 
-header{
-background:var(--navy);
-color:#fff;
-position:sticky;
-top:0;
-z-index:20;
-box-shadow:0 4px 18px #07132630
-}
-
-.nav{
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:18px;
-min-height:76px
-}
-
-.brand{
-display:flex;
-align-items:center;
-gap:12px;
-font-weight:800;
-letter-spacing:.2px
-}
-
-.logo{
-width:45px;
-height:45px;
-border:2px solid var(--gold);
-border-radius:12px;
-display:grid;
-place-items:center;
-color:var(--gold);
-font-size:25px;
-font-weight:900
-}
-
-.brand small{
-display:block;
-color:#d8e0ed;
-font-size:11px;
-font-weight:500;
-letter-spacing:1.1px
-}
-
-nav{
-display:flex;
-gap:22px;
-align-items:center;
-font-size:14px
-}
-
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:15px}
+.brand{font-weight:bold;display:flex;align-items:center;gap:12px}
+.logo{width:45px;height:45px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:25px}
+.brand small{display:block;font-size:11px;color:#d8e0ed}
+nav{display:flex;gap:20px;font-size:14px}
 nav a:hover{color:var(--gold)}
+.menu{display:none;background:transparent;color:white;border:1px solid white;padding:8px}
 
-.menu{
-display:none;
-background:transparent;
-border:1px solid #ffffff55;
-color:white;
-padding:8px 11px;
-border-radius:8px
-}
+.hero{background:linear-gradient(120deg,#0b1b35,#142b4e,#1b355a);color:white;padding:85px 0}
+.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:40px;align-items:center}
+.eyebrow,.kicker{color:var(--gold);font-weight:bold;letter-spacing:1.5px;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(38px,5.5vw,62px);line-height:1.1}
+.hero p{color:#dce5f1;font-size:18px}
+.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:18px;padding:25px}
+.hero-card strong{color:var(--gold);font-size:20px}
 
-.hero{
-background:linear-gradient(120deg,#0b1b35 0%,#142b4e 70%,#1b355a 100%);
-color:white;
-padding:88px 0 82px;
-position:relative;
-overflow:hidden
-}
-
-.hero:after{
-content:"M";
-position:absolute;
-right:7%;
-top:-100px;
-font-size:440px;
-font-weight:900;
-color:#ffffff08;
-pointer-events:none
-}
-
-.hero-grid{
-display:grid;
-grid-template-columns:1.35fr .65fr;
-gap:44px;
-align-items:center;
-position:relative;
-z-index:1
-}
-
-.eyebrow{
-color:var(--gold);
-font-size:13px;
-font-weight:800;
-letter-spacing:2px;
-text-transform:uppercase
-}
-
-h1{
-font-size:clamp(38px,5.5vw,62px);
-line-height:1.08;
-margin:15px 0 20px;
-max-width:760px
-}
-
-.hero p{
-font-size:18px;
-color:#dce5f1;
-max-width:650px
-}
-
-.actions{
-display:flex;
-gap:13px;
-flex-wrap:wrap;
-margin-top:28px
-}
-
-.btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-padding:13px 20px;
-border-radius:9px;
-font-weight:800;
-font-size:14px;
-border:1px solid transparent;
-cursor:pointer;
-transition:.2s
-}
-
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;font-weight:bold;border:0;cursor:pointer;font-size:14px}
 .btn-gold{background:var(--gold);color:#101d31}
-.btn-outline{border-color:#ffffff80;color:#fff}
-.btn:hover{transform:translateY(-1px);filter:brightness(1.04)}
+.btn-outline{border:1px solid white;color:white}
+.btn-whatsapp{background:#16834a;color:white}
+.btn-email{background:#2563eb;color:white}
+.btn-call{background:white;color:var(--navy)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
 
-.hero-card{
-background:#ffffff12;
-border:1px solid #ffffff30;
-border-radius:18px;
-padding:26px;
-backdrop-filter:blur(4px)
-}
+section{padding:65px 0}
+.section-head{text-align:center;max-width:720px;margin:0 auto 35px}
+.section-head h2,.about h2{font-size:32px;color:var(--navy)}
+.section-head p{color:var(--muted)}
 
-.hero-card strong{font-size:21px;color:var(--gold)}
-.hero-card p{font-size:15px;margin-bottom:0}
-
-section{padding:72px 0}
-
-.section-head{
-text-align:center;
-max-width:720px;
-margin:0 auto 38px
-}
-
-.section-head h2{
-font-size:34px;
-color:var(--navy);
-margin:8px 0
-}
-
-.section-head p{color:var(--muted);margin:0}
-
-.kicker{
-font-size:12px;
-letter-spacing:1.8px;
-color:#a47a2e;
-font-weight:800;
-text-transform:uppercase
-}
-
-.grid{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:18px
-}
-
-.service{
-padding:24px;
-border:1px solid #e5eaf1;
-border-radius:15px;
-background:#fff;
-box-shadow:0 8px 24px #0b1b3509
-}
-
-.service .ico{
-width:43px;
-height:43px;
-border-radius:12px;
-background:#f6edda;
-color:#91691f;
-display:grid;
-place-items:center;
-font-size:21px;
-margin-bottom:15px
-}
-
-.service h3{
-font-size:18px;
-color:var(--navy);
-margin:0 0 8px
-}
-
-.service p{
-font-size:14px;
-color:var(--muted);
-margin:0
-}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.service,.price-card{padding:23px;border:1px solid #e5eaf1;border-radius:15px;background:white}
+.service h3,.price-card h3{color:var(--navy)}
+.service p,.price-card li{font-size:14px;color:var(--muted)}
+.ico{font-size:25px;color:#91691f}
 
 .about{background:var(--cream)}
-
-.about-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:45px;
-align-items:center
-}
-
-.about h2{
-font-size:34px;
-color:var(--navy);
-line-height:1.2
-}
-
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
 .about p{color:#526176}
-
-.ticks{padding:0;list-style:none}
+.ticks{list-style:none;padding:0}
 .ticks li{padding:8px 0}
+.ticks li:before{content:"✓";color:#a47a2e;margin-right:10px}
 
-.ticks li:before{
-content:"✓";
-color:#a47a2e;
-font-weight:900;
-margin-right:10px
-}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.price-card ul{padding-left:18px}
+.note{background:#fff8e9;border-left:4px solid var(--gold);padding:14px;margin-top:20px;font-size:13px}
 
-.price-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:18px
-}
+.process{background:var(--navy);color:white}
+.process h2{color:white!important}
+.process .section-head p,.step p{color:#c5d0df}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.step{border:1px solid #ffffff30;border-radius:14px;padding:20px}
+.num{color:var(--gold);font-size:24px;font-weight:bold}
 
-.price-card{
-border:1px solid #e4e9f0;
-border-radius:15px;
-padding:24px
-}
-
-.price-card h3{
-margin:0 0 12px;
-color:var(--navy)
-}
-
-.price-card ul{
-padding-left:18px;
-color:#526176;
-font-size:14px
-}
-
-.price-card li{padding:4px 0}
-
-.note{
-background:#fff8e9;
-border-left:4px solid var(--gold);
-padding:14px 17px;
-border-radius:7px;
-color:#5d4b2a;
-font-size:13px;
-margin-top:22px
-}
-
-.process{background:var(--navy);color:#fff}
-.process .section-head h2{color:#fff}
-.process .section-head p{color:#c5d0df}
-
-.steps{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:20px
-}
-
-.step{
-border:1px solid #ffffff2c;
-border-radius:14px;
-padding:22px
-}
-
-.num{
-color:var(--gold);
-font-weight:900;
-font-size:24px
-}
-
-.step h3{margin:6px 0}
-.step p{color:#c5d0df;font-size:14px;margin:0}
-
-.contact-grid{
-display:grid;
-grid-template-columns:.9fr 1.1fr;
-gap:32px
-}
-
-.contact-panel{
-background:var(--navy);
-color:white;
-border-radius:17px;
-padding:28px
-}
-
-.contact-panel h3{color:var(--gold);margin-top:0}
-.contact-panel p{color:#d4deeb}
-
-.contact-line{
-padding:10px 0;
-border-bottom:1px solid #ffffff22;
-font-size:15px;
-overflow-wrap:anywhere
-}
-
-.contact-line b{
-display:block;
-color:var(--gold);
-font-size:12px;
-text-transform:uppercase;
-letter-spacing:1px
-}
-
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px}
+.contact-panel{background:var(--navy);color:white;border-radius:17px;padding:25px}
+.contact-panel h3,.contact-line b{color:var(--gold)}
+.contact-line{padding:10px 0;border-bottom:1px solid #ffffff22;overflow-wrap:anywhere}
+.contact-line b{display:block;font-size:12px}
 form{display:grid;gap:13px}
+label{font-size:13px;font-weight:bold}
+input,textarea,select{width:100%;padding:13px;border:1px solid #d8e0e9;border-radius:8px;font:inherit}
+textarea{min-height:110px}
+.contact-actions-stacked{display:grid;gap:10px}
+.contact-actions button{width:100%}
+.form-status{padding:12px;background:#eef6ff;color:#173b68;border-radius:8px;display:none;font-size:13px}
+.small{font-size:12px;color:var(--muted)}
 
-label{
-font-size:13px;
-font-weight:700;
-color:var(--navy)
-}
+.auth-section{background:#f7f8fb}
+.auth-card{max-width:650px;margin:auto;background:white;padding:25px;border:1px solid #e5eaf1;border-radius:15px;box-shadow:0 8px 25px #0b1b3509}
+.auth-card h3{color:var(--navy)}
+.auth-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.auth-card button{width:100%;margin-top:10px}
+.auth-status{padding:12px;background:#eef6ff;color:#173b68;border-radius:8px;display:none;margin-top:12px}
+.dashboard{display:none;background:#fff8e9;padding:20px;border-radius:12px;margin-top:20px}
+.dashboard h3{color:var(--navy)}
+.client-number{font-size:24px;font-weight:bold;color:#91691f}
 
-input,textarea,select{
-width:100%;
-padding:13px;
-border:1px solid #d8e0e9;
-border-radius:8px;
-font:inherit;
-background:white
-}
-
-textarea{min-height:120px;resize:vertical}
-
-/* THREE ENQUIRY BUTTONS */
-
-.contact-actions-stacked{
-display:flex;
-flex-direction:column;
-gap:12px;
-width:100%;
-margin-top:8px
-}
-
-.contact-actions-stacked .btn{
-width:100%;
-min-height:48px;
-cursor:pointer
-}
-
-.btn-whatsapp{
-background:#16834a;
-color:#fff
-}
-
-.btn-email{
-background:#2563eb;
-color:#fff
-}
-
-.btn-call{
-background:#fff;
-color:var(--navy);
-border-color:#d8e0e9
-}
-
-.form-status{
-display:none;
-padding:12px;
-border-radius:8px;
-background:#eef6ff;
-color:#173b68;
-font-size:13px;
-margin-top:8px
-}
-
-.small{
-font-size:12px;
-color:var(--muted)
-}
-
-footer{
-background:#071326;
-color:#c5d0df;
-padding:25px 0;
-font-size:13px
-}
-
-footer .foot{
-display:flex;
-justify-content:space-between;
-gap:20px;
-flex-wrap:wrap
-}
+footer{background:#071326;color:#c5d0df;padding:25px 0;font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 
 @media(max-width:850px){
-.grid{grid-template-columns:repeat(2,1fr)}
-.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
-.price-grid{grid-template-columns:1fr 1fr}
+ .grid{grid-template-columns:repeat(2,1fr)}
+ .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+ .price-grid{grid-template-columns:1fr 1fr}
 }
-
 @media(max-width:620px){
-
-.nav{min-height:68px}
-
-nav{
-display:none;
-position:absolute;
-top:68px;
-left:0;
-right:0;
-background:var(--navy);
-padding:18px 4%;
-flex-direction:column;
-align-items:flex-start
+ nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);padding:18px;flex-direction:column}
+ nav.open{display:flex}
+ .menu{display:block}
+ .grid,.price-grid,.steps,.auth-grid{grid-template-columns:1fr}
+ .hero{padding:60px 0}
 }
-
-nav.open{display:flex}
-.menu{display:block}
-.hero{padding:65px 0}
-.hero-card{max-width:440px}
-
-.grid,.price-grid,.steps{
-grid-template-columns:1fr
-}
-
-.section-head h2,.about h2{font-size:29px}
-section{padding:56px 0}
-}
-
 </style>
 </head>
 
@@ -481,125 +123,68 @@ section{padding:56px 0}
 
 <header>
 <div class="container nav">
-
-<a class="brand" href="#home" aria-label="Motion Digital home">
+<a class="brand" href="#home">
 <span class="logo">M</span>
-<span>Motion Digital<small>& ACCOUNTS SERVICES</small></span>
+<span>Motion Digital<small>&amp; ACCOUNTS SERVICES</small></span>
 </a>
-
-<button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">
-Menu ☰
-</button>
-
+<button class="menu" id="menuBtn">Menu ☰</button>
 <nav id="navLinks">
 <a href="#home">Home</a>
 <a href="#services">Services</a>
 <a href="#about">About</a>
 <a href="#prices">Prices</a>
+<a href="#client">Client Portal</a>
 <a href="#contact">Contact</a>
 </nav>
-
 </div>
 </header>
 
 <main>
 
-<!-- HOME -->
-
 <section class="hero" id="home">
 <div class="container hero-grid">
-
 <div>
-<div class="eyebrow">Professional digital & business support · Mutare, Zimbabwe</div>
-
+<div class="eyebrow">Professional digital &amp; business support · Mutare, Zimbabwe</div>
 <h1>Your documents. Our expertise. Your success.</h1>
-
-<p>
-Practical document, research-support, bookkeeping and business administration services to help individuals, students and growing businesses work with confidence.
-</p>
-
+<p>Practical document, research-support, bookkeeping and business administration services to help individuals, students and growing businesses work with confidence.</p>
 <div class="actions">
-<a class="btn btn-gold" href="https://wa.me/263788915666?text=Hello%20Motion%20Digital%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">
-Chat on WhatsApp
-</a>
-
-<a class="btn btn-outline" href="#services">
-Explore our services
-</a>
+<a class="btn btn-gold" href="https://wa.me/263788915666">Chat on WhatsApp</a>
+<a class="btn btn-outline" href="#services">Explore our services</a>
 </div>
 </div>
-
 <div class="hero-card">
 <strong>Reliable support. Clear communication.</strong>
-<p>
-From a polished CV to organised business records, we help you present your work professionally and keep your information in order.
-</p>
+<p>From a polished CV to organised business records, we help you present your work professionally.</p>
 </div>
-
 </div>
 </section>
-
-<!-- SERVICES -->
 
 <section id="services">
 <div class="container">
-
 <div class="section-head">
 <div class="kicker">What we do</div>
 <h2>Services designed around your needs</h2>
-<p>Choose a service or contact us for a tailored quotation. Final pricing depends on the scope and complexity of the work.</p>
+<p>Choose a service or contact us for a tailored quotation.</p>
 </div>
-
 <div class="grid">
-
-<article class="service">
-<div class="ico">▤</div>
-<h3>Digital & Documents</h3>
-<p>CV preparation and editing, cover letters, typing, proofreading, PDF editing, business profiles, invoices and presentations.</p>
-</article>
-
-<article class="service">
-<div class="ico">⌕</div>
-<h3>Research Support</h3>
-<p>Topic development guidance, proposal feedback, research tools, data preparation, analysis guidance, referencing and formatting.</p>
-</article>
-
-<article class="service">
-<div class="ico">▦</div>
-<h3>Accounting & Finance</h3>
-<p>Bookkeeping, cashbooks, bank reconciliations, budgets, payroll preparation support and financial reports from supplied records.</p>
-</article>
-
-<article class="service">
-<div class="ico">▣</div>
-<h3>Business & Admin</h3>
-<p>Business plans and proposals, quotations, stock trackers, sales and expense spreadsheets, forms and business records.</p>
-</article>
-
+<article class="service"><div class="ico">▤</div><h3>Digital &amp; Documents</h3><p>CV preparation and editing, cover letters, typing, proofreading, PDF editing, business profiles, invoices and presentations.</p></article>
+<article class="service"><div class="ico">⌕</div><h3>Research Support</h3><p>Topic development guidance, proposal feedback, research tools, data preparation, analysis guidance, referencing and formatting.</p></article>
+<article class="service"><div class="ico">▦</div><h3>Accounting &amp; Finance</h3><p>Bookkeeping, cashbooks, bank reconciliations, budgets, payroll preparation support and financial reports.</p></article>
+<article class="service"><div class="ico">▣</div><h3>Business &amp; Admin</h3><p>Business plans and proposals, quotations, stock trackers, sales and expense spreadsheets, forms and business records.</p></article>
 </div>
 </div>
 </section>
 
-<!-- ABOUT -->
-
 <section class="about" id="about">
 <div class="container about-grid">
-
 <div>
 <div class="kicker">About our business</div>
-
 <h2>Professional support that makes work easier.</h2>
-
-<p>
-Motion Digital & Accounts Services is a Mutare-based service business offering practical digital, administrative and accounting support. We focus on clear communication, careful handling of information and work that is organised to meet each client's needs.
-</p>
-
+<p>Motion Digital &amp; Accounts Services is a Mutare-based service business offering practical digital, administrative and accounting support.</p>
 <p><b>Our slogan:</b> Your documents. Our expertise. Your success.</p>
 </div>
-
 <div>
-<h3 style="color:var(--navy)">Our commitment</h3>
-
+<h3>Our commitment</h3>
 <ul class="ticks">
 <li>Professional and confidential handling of client information</li>
 <li>Clear quotations before work begins</li>
@@ -608,115 +193,90 @@ Motion Digital & Accounts Services is a Mutare-based service business offering p
 <li>Honest timelines and communication</li>
 </ul>
 </div>
-
 </div>
 </section>
 
-<!-- PRICES -->
-
 <section id="prices">
 <div class="container">
-
 <div class="section-head">
 <div class="kicker">Indicative starting prices</div>
 <h2>Affordable service options</h2>
 <p>Prices are in US dollars (USD). These are guide prices, not fixed quotations.</p>
 </div>
-
 <div class="price-grid">
-
-<div class="price-card">
-<h3>Documents</h3>
-<ul>
-<li>CV editing — from $1</li>
-<li>CV preparation — from $3</li>
-<li>Cover letter — from $1</li>
-<li>CV + cover letter — from $4</li>
-<li>Typing / proofreading — from $1 per page</li>
-<li>Invoice or receipt — from $1</li>
-<li>Business profile — from $5</li>
-</ul>
+<div class="price-card"><h3>Documents</h3><ul>
+<li>CV editing — from $1</li><li>CV preparation — from $3</li><li>Cover letter — from $1</li><li>CV + cover letter — from $4</li><li>Typing / proofreading — from $1 per page</li><li>Invoice or receipt — from $1</li><li>Business profile — from $5</li>
+</ul></div>
+<div class="price-card"><h3>Research support</h3><ul>
+<li>Topic guidance — from $3</li><li>Proposal feedback — from $5</li><li>Questionnaire review — from $5</li><li>Data entry — from $2</li><li>Excel analysis support — from $5</li><li>SPSS descriptive analysis support — from $10</li><li>Proofreading / formatting — quoted by length</li>
+</ul></div>
+<div class="price-card"><h3>Accounting &amp; business</h3><ul>
+<li>Cashbook setup — from $3</li><li>Bank reconciliation — from $3</li><li>Basic bookkeeping — from $5</li><li>Budget preparation — from $5</li><li>Cash-flow forecast — from $10</li><li>Payroll support — from $5</li><li>Business records support — from $20</li>
+</ul></div>
 </div>
-
-<div class="price-card">
-<h3>Research support</h3>
-<ul>
-<li>Topic guidance — from $3</li>
-<li>Proposal feedback — from $5</li>
-<li>Questionnaire review — from $5</li>
-<li>Data entry — from $2</li>
-<li>Excel analysis support — from $5</li>
-<li>SPSS descriptive analysis support — from $10</li>
-<li>Proofreading / formatting — quoted by length</li>
-</ul>
-</div>
-
-<div class="price-card">
-<h3>Accounting & business</h3>
-<ul>
-<li>Cashbook setup — from $3</li>
-<li>Bank reconciliation — from $3</li>
-<li>Basic bookkeeping — from $5</li>
-<li>Budget preparation — from $5</li>
-<li>Cash-flow forecast — from $10</li>
-<li>Payroll support — from $5</li>
-<li>Business records support — from $20</li>
-</ul>
-</div>
-
-</div>
-
-<div class="note">
-<b>Important:</b> Research services provide guidance, feedback, editing, formatting and analysis support. Clients remain responsible for their own assessed academic work and submitted findings. Accounting services are based on records supplied by the client and do not constitute statutory audit or regulated assurance services.
-</div>
-
-<p class="small" style="text-align:center;margin-top:18px">
-Ask for a quotation for urgent work, large documents, complex analysis or ongoing monthly support.
-</p>
-
+<div class="note"><b>Important:</b> Research services provide guidance, feedback, editing, formatting and analysis support. Clients remain responsible for their own assessed academic work. Accounting services do not constitute statutory audit or regulated assurance services.</div>
 </div>
 </section>
 
-<!-- PROCESS -->
-
 <section class="process">
 <div class="container">
-
 <div class="section-head">
 <div class="kicker">Simple process</div>
 <h2>Getting started is easy</h2>
 <p>Tell us what you need and we'll guide you through the next steps.</p>
 </div>
-
 <div class="steps">
-
-<div class="step">
-<div class="num">01</div>
-<h3>Send an enquiry</h3>
-<p>Contact us on WhatsApp or email and briefly explain the service you need.</p>
-</div>
-
-<div class="step">
-<div class="num">02</div>
-<h3>Receive a quotation</h3>
-<p>We'll confirm the scope, price, required information and expected turnaround.</p>
-</div>
-
-<div class="step">
-<div class="num">03</div>
-<h3>We get to work</h3>
-<p>Once the details are agreed, we'll complete the service and communicate with you.</p>
-</div>
-
+<div class="step"><div class="num">01</div><h3>Send an enquiry</h3><p>Contact us and explain the service you need.</p></div>
+<div class="step"><div class="num">02</div><h3>Receive a quotation</h3><p>We'll confirm the scope, price and turnaround.</p></div>
+<div class="step"><div class="num">03</div><h3>We get to work</h3><p>Once details are agreed, we'll complete your service.</p></div>
 </div>
 </div>
 </section>
 
-<!-- CONTACT -->
+<!-- CLIENT REGISTRATION AND LOGIN -->
+<section class="auth-section" id="client">
+<div class="container">
+<div class="section-head">
+<div class="kicker">MDA Client Portal</div>
+<h2>Become an MDA client</h2>
+<p>Create an account to receive your unique MDA client number.</p>
+</div>
+
+<div class="auth-card" id="authCard">
+<h3>Client registration</h3>
+<div class="auth-grid">
+<div><label for="regName">Full name</label><input id="regName" placeholder="Your full name"></div>
+<div><label for="regPhone">Phone number</label><input id="regPhone" placeholder="+263..."></div>
+<div><label for="regEmail">Email address</label><input id="regEmail" type="email" placeholder="Your email"></div>
+<div><label for="regPassword">Create password</label><input id="regPassword" type="password" minlength="8" placeholder="At least 8 characters"></div>
+</div>
+<button class="btn btn-gold" id="registerBtn" type="button">Register as MDA Client</button>
+
+<hr style="margin:25px 0;border:0;border-top:1px solid #eee">
+
+<h3>Already registered? Sign in</h3>
+<label for="loginEmail">Email address</label>
+<input id="loginEmail" type="email" placeholder="Your registered email">
+<label for="loginPassword">Password</label>
+<input id="loginPassword" type="password" placeholder="Your password">
+<button class="btn btn-gold" id="loginBtn" type="button">Client Login</button>
+
+<div id="authStatus" class="auth-status" role="status"></div>
+
+<div class="dashboard" id="clientDashboard">
+<h3>Welcome to MDA Client Portal</h3>
+<p>Your unique client number:</p>
+<div class="client-number" id="clientNumber">Loading...</div>
+<p id="clientNameDisplay"></p>
+<p id="clientEmailDisplay"></p>
+<button class="btn btn-call" id="logoutBtn" type="button">Log Out</button>
+</div>
+</div>
+</div>
+</section>
 
 <section id="contact">
 <div class="container">
-
 <div class="section-head">
 <div class="kicker">Get in touch</div>
 <h2>Let's discuss what you need</h2>
@@ -724,87 +284,40 @@ Ask for a quotation for urgent work, large documents, complex analysis or ongoin
 </div>
 
 <div class="contact-grid">
-
 <div class="contact-panel">
-
-<h3>Motion Digital & Accounts Services</h3>
+<h3>Motion Digital &amp; Accounts Services</h3>
 <p>Your documents. Our expertise. Your success.</p>
-
-<div class="contact-line">
-<b>WhatsApp</b>
-<a href="https://wa.me/263788915666" target="_blank" rel="noopener">+263 788 915 666</a>
+<div class="contact-line"><b>WhatsApp</b><a href="https://wa.me/263788915666">+263 788 915 666</a></div>
+<div class="contact-line"><b>Phone calls</b><a href="tel:+263789978466">+263 789 978 466</a></div>
+<div class="contact-line"><b>Email</b><a href="mailto:motionchips1@gmail.com">motionchips1@gmail.com</a></div>
+<div class="contact-line"><b>Location</b>Mutare, Zimbabwe</div>
+<div class="actions">
+<a class="btn btn-whatsapp" href="https://wa.me/263788915666">WhatsApp us</a>
+<a class="btn btn-email" href="mailto:motionchips1@gmail.com">Email us</a>
+<a class="btn btn-call" href="tel:+263789978466">Call us</a>
 </div>
-
-<div class="contact-line">
-<b>Phone calls</b>
-<a href="tel:+263789978466">+263 789 978 466</a>
-</div>
-
-<div class="contact-line">
-<b>Email</b>
-<a href="mailto:motionchips1@gmail.com">motionchips1@gmail.com</a>
-</div>
-
-<div class="contact-line">
-<b>Location</b>
-Mutare, Zimbabwe
-</div>
-
 </div>
 
 <div>
-
 <form id="enquiryForm">
-
-<div>
-<label for="name">Your name</label>
-<input id="name" name="name" autocomplete="name" required placeholder="Enter your name">
-</div>
-
-<div>
-<label for="service">Service you are interested in</label>
-
-<select id="service" name="service">
+<div><label for="name">Your name</label><input id="name" required placeholder="Enter your name"></div>
+<div><label for="service">Service you are interested in</label>
+<select id="service">
 <option>CV / document services</option>
 <option>Research support</option>
 <option>Accounting / bookkeeping</option>
 <option>Business / administration</option>
 <option>Other enquiry</option>
-</select>
-</div>
-
-<div>
-<label for="message">How can we help?</label>
-
-<textarea id="message" name="message" required placeholder="Briefly describe what you need..."></textarea>
-</div>
-
-<!-- THREE ENQUIRY BUTTONS -->
-
+</select></div>
+<div><label for="message">How can we help?</label><textarea id="message" required placeholder="Briefly describe what you need..."></textarea></div>
 <div class="contact-actions-stacked">
-
-<button class="btn btn-gold" type="button" id="sendCall">
-Send enquiry via Direct Call
-</button>
-
-<button class="btn btn-whatsapp" type="button" id="sendWhatsApp">
-Send enquiry via WhatsApp
-</button>
-
-<button class="btn btn-email" type="button" id="sendEmail">
-Send enquiry via Email
-</button>
-
+<button class="btn btn-gold" type="button" id="sendCall">Send enquiry via Direct Call</button>
+<button class="btn btn-gold" type="button" id="sendWhatsApp">Send enquiry via WhatsApp</button>
+<button class="btn btn-gold" type="button" id="sendEmail">Send enquiry via Email</button>
 </div>
-
-<div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
-
-<p class="small">
-Direct Call opens your phone dialler. WhatsApp opens a prepared message. Email opens your email application with the enquiry prepared. You must review and send the message yourself.
-</p>
-
+<div id="formStatus" class="form-status"></div>
+<p class="small">Direct Call opens your phone dialler. WhatsApp opens a prepared message. Email opens your email app.</p>
 </form>
-
 </div>
 </div>
 </div>
@@ -812,381 +325,263 @@ Direct Call opens your phone dialler. WhatsApp opens a prepared message. Email o
 
 </main>
 
-<!-- FOOTER -->
-
 <footer>
 <div class="container foot">
-<span>© <span id="year"></span> Motion Digital & Accounts Services</span>
+<span>© <span id="year"></span> Motion Digital &amp; Accounts Services</span>
 <span>Mutare, Zimbabwe · Your documents. Our expertise. Your success.</span>
 </div>
 </footer>
 
-<!-- JAVASCRIPT -->
+<!-- Supabase JavaScript library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
 <script>
+// ==========================================
+// MDA SUPABASE CONNECTION
+// ==========================================
 
-// MOBILE NAVIGATION
+const SUPABASE_URL = "https://quvudoqvodezpwcveoos.supabase.co";
+const SUPABASE_KEY = "sb_publishable_hVLiFwo0TixpCC7qOYeYyA_ieaud3Ek";
 
-const menuBtn = document.getElementById('menuBtn');
-const nav = document.getElementById('navLinks');
+const supabaseClient = window.supabase.createClient(
+ SUPABASE_URL,
+ SUPABASE_KEY
+);
 
-menuBtn.addEventListener('click', () => {
-const opened = nav.classList.toggle('open');
-menuBtn.setAttribute('aria-expanded', String(opened));
+// ==========================================
+// WEBSITE NAVIGATION
+// ==========================================
+
+const menuBtn = document.getElementById("menuBtn");
+const nav = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+ nav.classList.toggle("open");
 });
 
-nav.querySelectorAll('a').forEach(a => {
-a.addEventListener('click', () => {
-nav.classList.remove('open');
-menuBtn.setAttribute('aria-expanded', 'false');
-});
+nav.querySelectorAll("a").forEach(a => {
+ a.addEventListener("click", () => nav.classList.remove("open"));
 });
 
-// AUTOMATIC COPYRIGHT YEAR
+document.getElementById("year").textContent = new Date().getFullYear();
 
-document.getElementById('year').textContent = new Date().getFullYear();
+// ==========================================
+// STATUS MESSAGE
+// ==========================================
 
-// GET CUSTOMER ENQUIRY
+function authMessage(message) {
+ const box = document.getElementById("authStatus");
+ box.style.display = "block";
+ box.textContent = message;
+}
+
+// ==========================================
+// MDA CLIENT REGISTRATION
+// ==========================================
+
+document.getElementById("registerBtn").addEventListener("click", async () => {
+
+ const button = document.getElementById("registerBtn");
+
+ const fullName = document.getElementById("regName").value.trim();
+ const phone = document.getElementById("regPhone").value.trim();
+ const email = document.getElementById("regEmail").value.trim();
+ const password = document.getElementById("regPassword").value;
+
+ if (!fullName || !phone || !email || password.length < 8) {
+  authMessage("Please complete all registration fields. Password must be at least 8 characters.");
+  return;
+ }
+
+ button.disabled = true;
+ button.textContent = "Registering...";
+
+ try {
+  const { data, error } = await supabaseClient.auth.signUp({
+   email: email,
+   password: password,
+   options: {
+    data: {
+     full_name: fullName,
+     phone: phone
+    },
+    emailRedirectTo: window.location.origin + window.location.pathname
+   }
+  });
+
+  if (error) throw error;
+
+  if (data.session) {
+   await loadClientProfile();
+   authMessage("Registration successful. Welcome to MDA!");
+  } else {
+   authMessage("Registration received. Please check your email and confirm your account before logging in.");
+  }
+
+ } catch (error) {
+  authMessage("Registration error: " + error.message);
+ } finally {
+  button.disabled = false;
+  button.textContent = "Register as MDA Client";
+ }
+
+});
+
+// ==========================================
+// CLIENT LOGIN
+// ==========================================
+
+document.getElementById("loginBtn").addEventListener("click", async () => {
+
+ const button = document.getElementById("loginBtn");
+ const email = document.getElementById("loginEmail").value.trim();
+ const password = document.getElementById("loginPassword").value;
+
+ if (!email || !password) {
+  authMessage("Enter your email address and password.");
+  return;
+ }
+
+ button.disabled = true;
+ button.textContent = "Signing in...";
+
+ try {
+  const { error } = await supabaseClient.auth.signInWithPassword({
+   email: email,
+   password: password
+  });
+
+  if (error) throw error;
+
+  await loadClientProfile();
+  authMessage("Welcome back to Motion Digital & Accounts Services!");
+
+ } catch (error) {
+  authMessage("Login error: " + error.message);
+ } finally {
+  button.disabled = false;
+  button.textContent = "Client Login";
+ }
+
+});
+
+// ==========================================
+// LOAD CLIENT PROFILE AND NUMBER
+// ==========================================
+
+async function loadClientProfile() {
+
+ const { data: userData, error: userError } =
+  await supabaseClient.auth.getUser();
+
+ if (userError || !userData.user) return;
+
+ const user = userData.user;
+
+ const { data: profile, error } = await supabaseClient
+  .from("client_profiles")
+  .select("client_number, full_name, email, phone")
+  .eq("id", user.id)
+  .single();
+
+ if (error) {
+  authMessage("Your account is signed in, but your client profile could not be loaded. Please contact MDA.");
+  console.error(error);
+  return;
+ }
+
+ document.getElementById("clientDashboard").style.display = "block";
+ document.getElementById("clientNumber").textContent = profile.client_number;
+ document.getElementById("clientNameDisplay").textContent =
+  "Client name: " + (profile.full_name || "");
+ document.getElementById("clientEmailDisplay").textContent =
+  "Email: " + (profile.email || "");
+
+ document.getElementById("authCard").scrollIntoView({behavior:"smooth"});
+}
+
+// ==========================================
+// LOGOUT
+// ==========================================
+
+document.getElementById("logoutBtn").addEventListener("click", async () => {
+
+ const { error } = await supabaseClient.auth.signOut();
+
+ if (error) {
+  authMessage("Logout error: " + error.message);
+  return;
+ }
+
+ document.getElementById("clientDashboard").style.display = "none";
+ authMessage("You have successfully logged out.");
+
+});
+
+// Restore an existing login session
+supabaseClient.auth.getSession().then(({data}) => {
+ if (data.session) loadClientProfile();
+});
+
+// ==========================================
+// ORIGINAL MDA ENQUIRY BUTTONS
+// ==========================================
 
 function getEnquiry() {
+ const name = document.getElementById("name").value.trim();
+ const service = document.getElementById("service").value;
+ const message = document.getElementById("message").value.trim();
 
-const form = document.getElementById('enquiryForm');
+ const status = document.getElementById("formStatus");
 
-if (!form.reportValidity()) {
-return null;
+ if (!name || !message) {
+  status.style.display = "block";
+  status.textContent = "Please enter your name and enquiry before continuing.";
+  return null;
+ }
+
+ return `Hello Motion Digital & Accounts Services. My name is ${name}. I am enquiring about: ${service}. Details: ${message}`;
 }
 
-const name = document.getElementById('name').value.trim();
-const service = document.getElementById('service').value;
-const message = document.getElementById('message').value.trim();
+document.getElementById("sendCall").addEventListener("click", () => {
+ const text = getEnquiry();
+ if (!text) return;
 
-return `Hello Motion Digital & Accounts Services.
-
-My name is ${name}.
-
-I am enquiring about: ${service}.
-
-Details: ${message}
-
-Thank you.`; 
-}
-
-// SHOW STATUS
-
-function showStatus(message) {
-const status = document.getElementById('formStatus');
-status.style.display = 'block';
-status.textContent = message;
-}
-
-// DIRECT CALL BUTTON
-
-document.getElementById('sendCall').addEventListener('click', () => {
-
-const text = getEnquiry();
-
-if (!text) return;
-
-showStatus('Your phone dialler is opening. Call +263 789 978 466 to discuss your enquiry.');
-
-window.location.href = 'tel:+263789978466';
-
+ const status = document.getElementById("formStatus");
+ status.style.display = "block";
+ status.textContent = "Your phone dialler will open. Call us on +263 789 978 466.";
+ window.location.href = "tel:+263789978466";
 });
 
-// WHATSAPP BUTTON
+document.getElementById("sendWhatsApp").addEventListener("click", () => {
+ const text = getEnquiry();
+ if (!text) return;
 
-document.getElementById('sendWhatsApp').addEventListener('click', () => {
+ const status = document.getElementById("formStatus");
+ status.style.display = "block";
+ status.textContent = "Your WhatsApp message is ready. Review it and tap Send.";
 
-const text = getEnquiry();
-
-if (!text) return;
-
-showStatus('WhatsApp is opening with your enquiry prepared. Review it and tap Send.');
-
-const url = 'https://wa.me/263788915666?text=' + encodeURIComponent(text);
-
-window.open(url, '_blank');
-
+ window.open(
+  "https://wa.me/263788915666?text=" + encodeURIComponent(text),
+  "_blank"
+ );
 });
 
-// EMAIL BUTTON
+document.getElementById("sendEmail").addEventListener("click", () => {
+ const text = getEnquiry();
+ if (!text) return;
 
-document.getElementById('sendEmail').addEventListener('click', () => {
+ const subject = encodeURIComponent("Website enquiry - Motion Digital & Accounts Services");
+ const body = encodeURIComponent(text);
 
-const text = getEnquiry();
+ const status = document.getElementById("formStatus");
+ status.style.display = "block";
+ status.textContent = "Your email is ready. Review it and tap Send.";
 
-if (!text) return;
-
-showStatus('Your email application is opening with your enquiry prepared. Review it and tap Send.');
-
-const subject = encodeURIComponent('Website Enquiry - Motion Digital & Accounts Services');
-
-const body = encodeURIComponent(text);
-
-const url = 'mailto:motionchips1@gmail.com?subject=' + subject + '&body=' + body;
-
-window.location.href = url;
-
+ window.location.href =
+  "mailto:motionchips1@gmail.com?subject=" + subject + "&body=" + body;
 });
 
 </script>
-
-<!-- MOTION DIGITAL & ACCOUNTS SERVICES CHATBOT -->
-
-<style>
-#motion-chat-button {
-  position: fixed;
-  bottom: 22px;
-  right: 20px;
-  width: 62px;
-  height: 62px;
-  border: none;
-  border-radius: 50%;
-  background: #087b55;
-  color: white;
-  font-size: 27px;
-  cursor: pointer;
-  z-index: 99999;
-  box-shadow: 0 4px 15px #0004;
-}
-
-#motion-chat-window {
-  display: none;
-  position: fixed;
-  bottom: 96px;
-  right: 20px;
-  width: 340px;
-  max-width: calc(100vw - 30px);
-  height: 460px;
-  max-height: 70vh;
-  background: white;
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 5px 30px #0004;
-  z-index: 99999;
-  font-family: Arial, sans-serif;
-}
-
-#motion-chat-header {
-  background: #087b55;
-  color: white;
-  padding: 17px;
-  font-weight: bold;
-}
-
-#motion-chat-header small {
-  display: block;
-  font-weight: normal;
-  margin-top: 5px;
-}
-
-#motion-chat-messages {
-  height: 320px;
-  max-height: calc(70vh - 140px);
-  overflow-y: auto;
-  padding: 14px;
-  background: #f5f7f6;
-}
-
-.motion-message {
-  padding: 10px 13px;
-  border-radius: 12px;
-  margin-bottom: 12px;
-  font-size: 14px;
-  line-height: 1.5;
-  max-width: 85%;
-  overflow-wrap: anywhere;
-}
-
-.motion-bot {
-  background: white;
-  color: #222;
-  border: 1px solid #ddd;
-}
-
-.motion-user {
-  background: #087b55;
-  color: white;
-  margin-left: auto;
-}
-
-#motion-chat-input-area {
-  display: flex;
-  padding: 10px;
-  gap: 7px;
-  border-top: 1px solid #ddd;
-}
-
-#motion-chat-input {
-  flex: 1;
-  min-width: 0;
-  border: 1px solid #ccc;
-  border-radius: 20px;
-  padding: 11px;
-  outline: none;
-}
-
-#motion-chat-send {
-  background: #087b55;
-  color: white;
-  border: none;
-  border-radius: 20px;
-  padding: 10px 15px;
-  cursor: pointer;
-}
-
-.motion-chat-options button {
-  display: block;
-  width: 100%;
-  margin-top: 7px;
-  padding: 9px;
-  background: white;
-  border: 1px solid #087b55;
-  color: #087b55;
-  border-radius: 8px;
-  cursor: pointer;
-  text-align: left;
-}
-</style>
-
-<button id="motion-chat-button" aria-label="Open chat"
- onclick="motionToggleChat()">💬</button>
-
-<div id="motion-chat-window">
-  <div id="motion-chat-header">
-    Motion Digital & Accounts Services
-    <small>Online assistance • Welcome!</small>
-  </div>
-
-  <div id="motion-chat-messages">
-    <div class="motion-message motion-bot">
-      Hello! 👋 Welcome to Motion Digital & Accounts Services.
-      How can we assist you today?
-    </div>
-
-    <div class="motion-chat-options" id="motion-chat-options">
-      <button onclick="motionQuickReply('What services do you offer?')">
-        Our services
-      </button>
-      <button onclick="motionQuickReply('How much do your services cost?')">
-        Prices and quotations
-      </button>
-      <button onclick="motionQuickReply('How can I make an enquiry?')">
-        Make an enquiry
-      </button>
-      <button onclick="motionQuickReply('How can I contact you?')">
-        Contact information
-      </button>
-    </div>
-  </div>
-
-  <div id="motion-chat-input-area">
-    <input id="motion-chat-input"
-      type="text"
-      placeholder="Type your message..."
-      onkeydown="if(event.key==='Enter') motionSendMessage()">
-
-    <button id="motion-chat-send"
-      onclick="motionSendMessage()">Send</button>
-  </div>
-</div>
-
-<script>
-function motionToggleChat() {
-  const chat = document.getElementById("motion-chat-window");
-  chat.style.display =
-    chat.style.display === "block" ? "none" : "block";
-}
-
-function motionAddMessage(message, sender) {
-  const messages = document.getElementById("motion-chat-messages");
-  const div = document.createElement("div");
-
-  div.className = "motion-message " +
-    (sender === "user" ? "motion-user" : "motion-bot");
-
-  div.textContent = message;
-  messages.appendChild(div);
-  messages.scrollTop = messages.scrollHeight;
-}
-
-function motionQuickReply(message) {
-  document.getElementById("motion-chat-options").style.display = "none";
-  motionAddMessage(message, "user");
-  motionBotReply(message);
-}
-
-function motionBotReply(message) {
-  const text = message.toLowerCase();
-  let reply = "";
-
-  if (text.includes("service") || text.includes("offer")) {
-    reply = "We provide digital, documentation and accounts-related services. Please tell us which particular service you need so our team can assist you.";
-  }
-
-  else if (text.includes("price") || text.includes("cost") ||
-           text.includes("quotation")) {
-    reply = "Our prices depend on the service requested. Please describe what you need and our team can provide a quotation.";
-  }
-
-  else if (text.includes("enquiry") || text.includes("help") ||
-           text.includes("assistance")) {
-    reply = "We would be happy to assist! Please explain your requirements or contact us through WhatsApp.";
-  }
-
-  else if (text.includes("contact") || text.includes("whatsapp") ||
-           text.includes("phone")) {
-    reply = "You can contact our team directly through WhatsApp or use the contact options on our website.";
-  }
-
-  else if (text.includes("hello") || text.includes("hi") ||
-           text.includes("good morning") ||
-           text.includes("good afternoon")) {
-    reply = "Hello! Welcome. How may Motion Digital & Accounts Services assist you today?";
-  }
-
-  else if (text.includes("thank")) {
-    reply = "You're most welcome! Thank you for choosing our services.";
-  }
-
-  else {
-    reply = "Thank you for your message. For more detailed assistance, please contact our team directly through WhatsApp.";
-  }
-
-  setTimeout(function() {
-    motionAddMessage(reply, "bot");
-
-    const messages = document.getElementById("motion-chat-messages");
-
-    const link = document.createElement("a");
-    link.href = "https://wa.me/263788915666";
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = "Chat with us on WhatsApp";
-    link.style.cssText =
-      "display:inline-block;background:#087b55;color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-size:13px;margin-bottom:12px;";
-
-    messages.appendChild(link);
-    messages.scrollTop = messages.scrollHeight;
-  }, 500);
-}
-
-function motionSendMessage() {
-  const input = document.getElementById("motion-chat-input");
-  const message = input.value.trim();
-
-  if (!message) return;
-
-  document.getElementById("motion-chat-options").style.display = "none";
-
-  motionAddMessage(message, "user");
-  input.value = "";
-  motionBotReply(message);
-}
-</script>
-
-<!-- END MOTION CHATBOT -->
-</body>
-
 </body>
 </html>
