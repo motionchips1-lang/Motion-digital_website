@@ -11,612 +11,269 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
 a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
 header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #07132630}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.2px}
-.logo{width:45px;height:45px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:25px;font-weight:900}
-.brand small{display:block;color:#d8e0ed;font-size:11px;font-weight:500;letter-spacing:1.1px}
-nav{display:flex;gap:22px;align-items:center;font-size:14px}nav a:hover{color:var(--gold)}
-.menu{display:none;background:transparent;border:1px solid #ffffff55;color:white;padding:8px 11px;border-radius:8px}
-.hero{background:linear-gradient(120deg,#0b1b35 0%,#142b4e 70%,#1b355a 100%);color:white;padding:88px 0 82px;position:relative;overflow:hidden}
-.hero:after{content:"M";position:absolute;right:7%;top:-100px;font-size:440px;font-weight:900;color:#ffffff08;pointer-events:none}
-.hero-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:44px;align-items:center;position:relative;z-index:1}
-.eyebrow{color:var(--gold);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
-h1{font-size:clamp(38px,5.5vw,62px);line-height:1.08;margin:15px 0 20px;max-width:760px}.hero p{font-size:18px;color:#dce5f1;max-width:650px}
-.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:9px;font-weight:800;font-size:14px;border:1px solid transparent;cursor:pointer}
-.btn-gold{background:var(--gold);color:#101d31}.btn-outline{border-color:#ffffff80;color:#fff}.btn:hover{transform:translateY(-1px);filter:brightness(1.04)}
-.btn-whatsapp{background:#16834a;color:#fff}.btn-email{background:#2563eb;color:#fff}.btn-call{background:#fff;color:var(--navy);border-color:#d8e0e9}
-.hero-card{background:#ffffff12;border:1px solid #ffffff30;border-radius:18px;padding:26px;backdrop-filter:blur(4px)}
-.hero-card strong{font-size:21px;color:var(--gold)}.hero-card p{font-size:15px;margin-bottom:0}
-section{padding:72px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 38px}.section-head h2{font-size:34px;color:var(--navy);margin:8px 0}.section-head p{color:var(--muted);margin:0}
-.kicker{font-size:12px;letter-spacing:1.8px;color:#a47a2e;font-weight:800;text-transform:uppercase}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.service{padding:24px;border:1px solid #e5eaf1;border-radius:15px;background:#fff;box-shadow:0 8px 24px #0b1b3509}
-.service .ico{width:43px;height:43px;border-radius:12px;background:#f6edda;color:#91691f;display:grid;place-items:center;font-size:21px;margin-bottom:15px}
-.service h3{font-size:18px;color:var(--navy);margin:0 0 8px}.service p{font-size:14px;color:var(--muted);margin:0}
-.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about h2{font-size:34px;color:var(--navy);line-height:1.2}.about p{color:#526176}.ticks{padding:0;list-style:none}.ticks li{padding:8px 0}.ticks li:before{content:"✓";color:#a47a2e;font-weight:900;margin-right:10px}
-.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.price-card{border:1px solid #e4e9f0;border-radius:15px;padding:24px}.price-card h3{margin:0 0 12px;color:var(--navy)}
-.price-card ul{padding-left:18px;color:#526176;font-size:14px}.price-card li{padding:4px 0}
-.note{background:#fff8e9;border-left:4px solid var(--gold);padding:14px 17px;border-radius:7px;color:#5d4b2a;font-size:13px;margin-top:22px}
-.process{background:var(--navy);color:#fff}.process .section-head h2{color:#fff}.process .section-head p{color:#c5d0df}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{border:1px solid #ffffff2c;border-radius:14px;padding:22px}.num{color:var(--gold);font-weight:900;font-size:24px}.step h3{margin:6px 0}.step p{color:#c5d0df;font-size:14px;margin:0}
-.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:32px}.contact-panel{background:var(--navy);color:white;border-radius:17px;padding:28px}.contact-panel h3{color:var(--gold);margin-top:0}.contact-panel p{color:#d4deeb}
-.contact-line{padding:10px 0;border-bottom:1px solid #ffffff22;font-size:15px;overflow-wrap:anywhere}.contact-line b{display:block;color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:1px}
-form{display:grid;gap:13px}label{font-size:13px;font-weight:700;color:var(--navy)}input,textarea,select{width:100%;padding:13px;border:1px solid #d8e0e9;border-radius:8px;font:inherit;background:white}textarea{min-height:120px;resize:vertical}
-.contact-actions{display:flex;gap:10px;flex-wrap:wrap}.contact-actions-stacked{display:grid;grid-template-columns:1fr;gap:10px}.contact-actions .btn{width:100%}.small{font-size:12px;color:var(--muted)}.form-status{padding:12px;border-radius:8px;background:#eef6ff;color:#173b68;font-size:13px;display:none}
-footer{background:#071326;color:#c5d0df;padding:25px 0;font-size:13px}footer .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:850px){.grid{grid-template-columns:repeat(2,1fr)}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.price-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:620px){.nav{min-height:68px}nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);padding:18px 4%;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.hero{padding:65px 0}.hero-card{max-width:440px}.grid,.price-grid,.steps{grid-template-columns:1fr}.section-head h2,.about h2{font-size:29px}section{padding:56px 0}}
-
-/* MDA CLIENT PORTAL */
-.portal{background:#f7f8fb}.portal-wrap{max-width:900px;margin:auto}.portal-panel{background:#fff;border:1px solid #e3e8ef;border-radius:16px;padding:24px;box-shadow:0 8px 24px #0b1b3509}.portal-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.portal-panel h3{color:var(--navy);margin:0 0 14px}.portal-form{display:grid;gap:11px}.portal-form .btn{width:100%;border:0}.portal-message{display:none;padding:12px 14px;border-radius:8px;margin-top:12px;font-size:14px;overflow-wrap:anywhere}.portal-message.info{display:block;background:#eef6ff;color:#173b68}.portal-message.success{display:block;background:#eaf8ef;color:#14532d}.portal-message.error{display:block;background:#fff0f0;color:#991b1b}.portal-dashboard{display:none;margin-top:18px}.portal-number{font-size:28px;font-weight:900;letter-spacing:1px;color:#8b641e;background:#fff8e9;border:1px dashed var(--gold);padding:16px;border-radius:10px;text-align:center}.portal-help{font-size:12px;color:var(--muted)}
-@media(max-width:650px){.portal-grid{grid-template-columns:1fr}.portal-panel{padding:18px}}
-
-/* MDA QUOTATIONS */
-.quote-area{margin-top:22px;padding-top:20px;border-top:1px solid #e5eaf1}.quote-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.quote-form .wide{grid-column:1/-1}.quote-list{display:grid;gap:12px;margin-top:16px}.quote-item{border:1px solid #e3e8ef;border-radius:11px;padding:15px;background:#fff}.quote-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.quote-number{font-weight:900;color:#8b641e}.quote-total{font-size:20px;font-weight:900;color:var(--navy)}.quote-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.quote-actions button{border:0}.quote-empty{color:var(--muted);font-size:14px;padding:12px 0}.quote-small{font-size:12px;color:var(--muted)}
-@media(max-width:650px){.quote-form{grid-template-columns:1fr}.quote-form .wide{grid-column:auto}}
-@media print{header,main>section:not(#client-portal),#mdaRegisterForm,#mdaLoginForm,#mdaLogoutBtn,.quote-form,.quote-actions,.quote-small,.section-head{display:none!important}body{background:#fff}.portal-panel{box-shadow:none;border:0}.quote-item{break-inside:avoid}}
-
-.quote-service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}.quote-service-option{display:grid;grid-template-columns:auto 1fr 76px;align-items:center;gap:9px;border:1px solid #e2e8f0;border-radius:9px;padding:10px;background:#fff}.quote-service-option input[type=checkbox]{width:17px;height:17px;accent-color:#98712d}.quote-service-option label{font-size:13px;margin:0;line-height:1.35}.quote-service-option .service-price{display:block;color:#64748b;font-size:11px}.quote-service-option input[type=number]{width:100%;min-width:0;padding:7px;border:1px solid #d7dee8;border-radius:6px}.quote-lines{margin:12px 0;padding-left:20px}.quote-lines li{margin:5px 0}@media(max-width:650px){.quote-service-grid{grid-template-columns:1fr}.quote-service-option{grid-template-columns:auto 1fr 72px}}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;line-height:1.2}.logo{width:45px;height:45px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:25px;font-weight:900;overflow:hidden}.brand-logo{width:45px;height:45px;object-fit:contain;background:#fff;border-radius:10px;padding:3px}.site-watermark{position:fixed;inset:0;z-index:0;pointer-events:none;display:grid;place-items:center;opacity:.035}.site-watermark img{width:min(62vw,650px);height:auto;object-fit:contain}.site-content{position:relative;z-index:1}
+.brand small{display:block;font-size:11px;color:#d7deea;font-weight:500;margin-top:4px}
+nav{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:700}nav a:hover{color:var(--gold)}
+.menu-toggle{display:none;background:transparent;color:white;border:1px solid #ffffff55;border-radius:8px;padding:8px 12px;font-size:20px}
+.hero{background:linear-gradient(125deg,#0b1b35,#18375e);color:#fff;padding:80px 0 76px;position:relative;overflow:hidden}.hero:after{content:"M";position:absolute;right:4%;bottom:-120px;font-size:390px;font-weight:900;color:#ffffff08;line-height:1}
+.hero-inner{position:relative;z-index:1;max-width:760px}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.12;margin:14px 0}.hero p{font-size:18px;color:#e3e9f2;max-width:660px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:8px;padding:12px 18px;font-weight:800;cursor:pointer;font-size:14px;transition:.2s}
+.btn-gold{background:var(--gold);color:#15233a}.btn-gold:hover{background:#edc66e;transform:translateY(-1px)}
+.btn-outline{border:1px solid #ffffff99;color:#fff;background:transparent}.btn-outline:hover{background:#ffffff14}
+.btn-navy{background:var(--navy);color:#fff}.btn:disabled{opacity:.55;cursor:not-allowed;transform:none}
+section{padding:66px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 34px}.section-head h2{font-size:32px;color:var(--navy);margin:0 0 10px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.service-card,.info-card,.portal-card{border:1px solid #e6eaf0;border-radius:14px;padding:22px;background:#fff;box-shadow:0 8px 25px #0b1b3509}
+.service-card h3{color:var(--navy);margin:10px 0 7px;font-size:17px}.service-card p{font-size:14px;color:var(--muted);margin:0}.service-icon{width:42px;height:42px;border-radius:12px;background:#f6efdf;color:#8b641e;display:grid;place-items:center;font-size:21px;font-weight:900}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.about h2{font-size:32px;color:var(--navy);line-height:1.2}.about p{color:#56657a}.tick-list{padding:0;list-style:none}.tick-list li{margin:10px 0}.tick-list li:before{content:"✓";color:#98712d;font-weight:900;margin-right:10px}
+.price-note{font-size:13px;color:var(--muted);text-align:center;margin-top:22px}.price-table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 8px 25px #0b1b3509}.price-table th,.price-table td{padding:13px 15px;border-bottom:1px solid #e8edf3;text-align:left}.price-table th{background:var(--navy);color:#fff}.price-table td:last-child{text-align:right;font-weight:800;color:#805d20}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.contact-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.contact-actions .btn{flex:1;min-width:130px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:13px;font-weight:800;color:var(--navy)}input,select,textarea{width:100%;padding:12px;border:1px solid #d7dee8;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:110px;resize:vertical}
+.message{display:none;padding:11px 13px;border-radius:8px;font-size:13px;margin:12px 0}.message.success{display:block;background:#eaf8ef;color:#17683a}.message.error{display:block;background:#fff0f0;color:#a12626}.message.info{display:block;background:#edf4ff;color:#244f85}
+footer{background:var(--navy);color:#dce4ef;padding:28px 0;text-align:center;font-size:13px}footer strong{color:var(--gold)}
+.portal{background:#f7f8fb}.portal-layout{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}.portal-card h3{margin:0 0 15px;color:var(--navy)}.portal-card .field{margin-bottom:12px}
+.dashboard{display:none;margin-top:22px}.dashboard-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.client-number{font-size:13px;color:#64748b}.client-number strong{color:#8b641e;font-size:18px}
+.quote-service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:10px}.quote-service-option{display:grid;grid-template-columns:auto 1fr 76px;align-items:center;gap:9px;border:1px solid #e2e8f0;border-radius:9px;padding:10px;background:#fff}.quote-service-option input[type=checkbox]{width:17px;height:17px;accent-color:#98712d}.quote-service-option label{font-size:13px;margin:0;line-height:1.35}.quote-service-option .service-price{display:block;color:#64748b;font-size:11px}.quote-service-option input[type=number]{width:100%;min-width:0;padding:7px;border:1px solid #d7dee8;border-radius:6px}.quote-summary{border-top:1px solid #e5eaf1;margin-top:12px;padding-top:10px;display:grid;gap:7px}.quote-summary>div{display:flex;justify-content:space-between;gap:14px}.quote-summary .grand{font-size:16px;color:var(--navy);font-weight:900}.quote-summary .grand b{color:#8b641e}.quote-lines{margin:12px 0;padding-left:20px}.quote-lines li{margin:5px 0}@media(max-width:650px){.quote-service-grid{grid-template-columns:1fr}.quote-service-option{grid-template-columns:auto 1fr 72px}}
+.quote-list{display:grid;gap:14px;margin-top:16px}.quote-item{border:1px solid #e2e8f0;border-radius:12px;padding:17px;background:#fff}.quote-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.quote-number{font-size:12px;color:#8b641e;font-weight:900;letter-spacing:.5px}.quote-total{font-size:20px;font-weight:900;color:var(--navy);white-space:nowrap}.quote-small{font-size:12px;color:#64748b;margin-top:10px}.quote-actions{margin-top:13px}.quote-empty{color:#64748b;font-size:14px;padding:15px;background:#f8fafc;border-radius:8px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.portal-layout{grid-template-columns:1fr}}
+@media(max-width:700px){.menu-toggle{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:16px 4%;flex-direction:column;align-items:flex-start;gap:14px}nav.open{display:flex}.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:60px 0}.hero p{font-size:16px}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.section-head h2{font-size:27px}.price-table th,.price-table td{padding:10px 8px;font-size:13px}}
 </style>
 </head>
 <body>
-<header><div class="container nav">
-<a class="brand" href="#home" aria-label="Motion Digital home"><span class="logo">M</span><span>Motion Digital<small>&amp; ACCOUNTS SERVICES</small></span></a>
-<button class="menu" id="menuBtn" aria-label="Open navigation" aria-expanded="false">Menu ☰</button>
-<nav id="navLinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#prices">Prices</a><a href="#client-portal">Client Portal</a><a href="#contact">Contact</a></nav>
-</div></header>
+<div class="site-watermark" aria-hidden="true" id="mdaSiteWatermark"></div>
+<div class="site-content">
+<header>
+<div class="container nav">
+<a class="brand" href="#home"><span class="logo">M</span><span>Motion Digital & Accounts Services<small>Your documents. Our expertise. Your success.</small></span></a>
+<button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+<nav id="mainNav"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#prices">Prices</a><a href="#portal">Client Portal</a><a href="#contact">Contact</a></nav>
+</div>
+</header>
 <main>
-<section class="hero" id="home"><div class="container hero-grid"><div>
-<div class="eyebrow">Professional digital &amp; business support · Mutare, Zimbabwe</div>
+<section class="hero" id="home"><div class="container hero-inner">
+<div class="eyebrow">Professional digital and business support</div>
 <h1>Your documents. Our expertise. Your success.</h1>
-<p>Practical document, research-support, bookkeeping and business administration services to help individuals, students and growing businesses work with confidence.</p>
-<div class="actions"><a class="btn btn-gold" href="https://wa.me/263788915666?text=Hello%20Motion%20Digital%2C%20I%20would%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn btn-outline" href="#services">Explore our services</a></div>
-</div><div class="hero-card"><strong>Reliable support. Clear communication.</strong><p>From a polished CV to organised business records, we help you present your work professionally and keep your information in order.</p></div></div></section>
-<section id="services"><div class="container"><div class="section-head"><div class="kicker">What we do</div><h2>Services designed around your needs</h2><p>Choose a service or contact us for a tailored quotation. Final pricing depends on the scope and complexity of the work.</p></div>
-<div class="grid">
-<article class="service"><div class="ico">▤</div><h3>Digital &amp; Documents</h3><p>CV preparation and editing, cover letters, typing, proofreading, PDF editing, business profiles, invoices and presentations.</p></article>
-<article class="service"><div class="ico">⌕</div><h3>Research Support</h3><p>Topic development guidance, proposal feedback, research tools, data preparation, analysis guidance, referencing and formatting.</p></article>
-<article class="service"><div class="ico">▦</div><h3>Accounting &amp; Finance</h3><p>Bookkeeping, cashbooks, bank reconciliations, budgets, payroll preparation support and financial reports from supplied records.</p></article>
-<article class="service"><div class="ico">▣</div><h3>Business &amp; Admin</h3><p>Business plans and proposals, quotations, stock trackers, sales and expense spreadsheets, forms and business records.</p></article>
-</div></div></section>
-<section class="about" id="about"><div class="container about-grid"><div><div class="kicker">About our business</div><h2>Professional support that makes work easier.</h2><p>Motion Digital &amp; Accounts Services is a Mutare-based service business offering practical digital, administrative and accounting support. We focus on clear communication, careful handling of information and work that is organised to meet each client's needs.</p><p><b>Our slogan:</b> Your documents. Our expertise. Your success.</p></div>
-<div><h3 style="color:var(--navy)">Our commitment</h3><ul class="ticks"><li>Professional and confidential handling of client information</li><li>Clear quotations before work begins</li><li>Careful formatting and attention to detail</li><li>Practical support for individuals, students and businesses</li><li>Honest timelines and communication</li></ul></div></div></section>
-<section id="prices"><div class="container"><div class="section-head"><div class="kicker">Indicative starting prices</div><h2>Affordable service options</h2><p>Prices are in US dollars (USD). These are guide prices, not fixed quotations.</p></div>
-<div class="price-grid">
-<div class="price-card"><h3>Documents</h3><ul><li>CV editing — from $1</li><li>CV preparation — from $3</li><li>Cover letter — from $1</li><li>CV + cover letter — from $4</li><li>Typing / proofreading — from $1 per page</li><li>Invoice or receipt — from $1</li><li>Business profile — from $5</li></ul></div>
-<div class="price-card"><h3>Research support</h3><ul><li>Topic guidance — from $3</li><li>Proposal feedback — from $5</li><li>Questionnaire review — from $5</li><li>Data entry — from $2</li><li>Excel analysis support — from $5</li><li>SPSS descriptive analysis support — from $10</li><li>Proofreading / formatting — quoted by length</li></ul></div>
-<div class="price-card"><h3>Accounting &amp; business</h3><ul><li>Cashbook setup — from $3</li><li>Bank reconciliation — from $3</li><li>Basic bookkeeping — from $5</li><li>Budget preparation — from $5</li><li>Cash-flow forecast — from $10</li><li>Payroll support — from $5</li><li>Business records support — from $20</li></ul></div>
-</div><div class="note"><b>Important:</b> Research services provide guidance, feedback, editing, formatting and analysis support. Clients remain responsible for their own assessed academic work and submitted findings. Accounting services are based on records supplied by the client and do not constitute statutory audit or regulated assurance services.</div>
-<p class="small" style="text-align:center;margin-top:18px">Ask for a quotation for urgent work, large documents, complex analysis or ongoing monthly support.</p></div></section>
-<section class="process"><div class="container"><div class="section-head"><div class="kicker">Simple process</div><h2>Getting started is easy</h2><p>Tell us what you need and we'll guide you through the next steps.</p></div>
-<div class="steps"><div class="step"><div class="num">01</div><h3>Send an enquiry</h3><p>Contact us on WhatsApp or email and briefly explain the service you need.</p></div><div class="step"><div class="num">02</div><h3>Receive a quotation</h3><p>We'll confirm the scope, price, required information and expected turnaround.</p></div><div class="step"><div class="num">03</div><h3>We get to work</h3><p>Once the details are agreed, we'll complete the service and communicate with you.</p></div></div></div></section>
+<p>Reliable document preparation, research support, accounting assistance and digital services for individuals, students and businesses across Zimbabwe.</p>
+<div class="hero-actions"><a class="btn btn-gold" href="#services">Explore our services</a><a class="btn btn-outline" href="https://wa.me/263788915666?text=Hello%20Motion%20Digital%20%26%20Accounts%20Services">Chat on WhatsApp</a></div>
+</div></section>
 
-<section class="portal" id="client-portal"><div class="container portal-wrap">
-<div class="section-head"><div class="kicker">MDA client portal</div><h2>Register or access your client account</h2><p>Create an account to receive your MDA client number, or sign in if you are already registered.</p></div>
-<div class="portal-panel">
-<div class="portal-grid">
-<div>
-<h3>Register as MDA Client</h3>
-<form id="mdaRegisterForm" class="portal-form">
-<div><label for="regFullName">Full name</label><input id="regFullName" name="full_name" autocomplete="name" required placeholder="Enter your full name"></div>
-<div><label for="regPhone">Phone number</label><input id="regPhone" name="phone" autocomplete="tel" required placeholder="e.g. +263 7..."></div>
-<div><label for="regEmail">Email address</label><input id="regEmail" name="email" type="email" autocomplete="email" required placeholder="Enter your email"></div>
-<div><label for="regPassword">Create password</label><input id="regPassword" name="password" type="password" autocomplete="new-password" minlength="8" required placeholder="At least 8 characters"></div>
+<section id="services"><div class="container">
+<div class="section-head"><h2>Our Services</h2><p>Practical, dependable support designed to help individuals and organisations work smarter.</p></div>
+<div class="grid">
+<article class="service-card"><div class="service-icon">✎</div><h3>Digital & Documents</h3><p>CV writing, typing, document formatting, proofreading, letters, business profiles and proposals.</p></article>
+<article class="service-card"><div class="service-icon">▤</div><h3>Research Support</h3><p>Research guidance, report writing, questionnaire review, academic formatting and assignment support.</p></article>
+<article class="service-card"><div class="service-icon">∑</div><h3>Accounting & Finance</h3><p>Bookkeeping, bank reconciliation, cashbooks, payroll support, budgets and financial reports.</p></article>
+<article class="service-card"><div class="service-icon">⌘</div><h3>Business & Admin</h3><p>Website design, data entry, digital services, administrative support and business records.</p></article>
+</div></div></section>
+
+<section class="about" id="about"><div class="container about-grid">
+<div><div class="eyebrow">About MDA</div><h2>Helping you move forward with confidence.</h2><p>Motion Digital & Accounts Services provides accessible and professional digital, documentation, research, accounting and administrative support. We serve individuals, students, entrepreneurs and companies in Mutare and other cities across Zimbabwe.</p><p>Our focus is to deliver practical solutions, clear communication and dependable service, both remotely and in person.</p></div>
+<div class="info-card"><h3>Why work with us?</h3><ul class="tick-list"><li>Professional and confidential service</li><li>Support for individuals and organisations</li><li>Remote and physical service options</li><li>Clear quotations before work begins</li><li>Convenient communication through WhatsApp and email</li></ul></div>
+</div></section>
+
+<section id="prices"><div class="container">
+<div class="section-head"><h2>Indicative Service Prices</h2><p>Prices below are starting prices in USD. Final quotations depend on the service scope and requirements.</p></div>
+<div style="overflow-x:auto"><table class="price-table"><thead><tr><th>Service</th><th>Starting price</th></tr></thead><tbody>
+<tr><td>CV editing</td><td>US$1</td></tr><tr><td>CV preparation</td><td>US$3</td></tr><tr><td>Cover letter</td><td>US$1</td></tr><tr><td>CV and cover letter package</td><td>US$4</td></tr><tr><td>Typing</td><td>US$1/page</td></tr><tr><td>Document formatting</td><td>US$2.50/page</td></tr><tr><td>Proofreading</td><td>US$2/page</td></tr><tr><td>Business letter</td><td>US$5</td></tr><tr><td>Business profile</td><td>US$5</td></tr><tr><td>Business proposal</td><td>From US$40</td></tr><tr><td>Research report writing</td><td>US$15/hour</td></tr><tr><td>Assignment support</td><td>US$8/hour</td></tr><tr><td>Data entry</td><td>US$2/hour</td></tr><tr><td>Excel analysis</td><td>From US$5</td></tr><tr><td>SPSS support</td><td>From US$10</td></tr><tr><td>Basic website design</td><td>From US$150</td></tr><tr><td>Business website design</td><td>From US$250</td></tr><tr><td>Advanced website design</td><td>From US$400</td></tr><tr><td>Bookkeeping</td><td>US$5/hour</td></tr><tr><td>Bank reconciliation</td><td>US$3/account</td></tr><tr><td>Payroll support</td><td>US$5/run</td></tr><tr><td>Financial reports</td><td>From US$25</td></tr><tr><td>Administrative support</td><td>US$10/hour</td></tr>
+</tbody></table></div><p class="price-note">ZiG quotations are available on request and are subject to confirmation. Use the Client Portal to generate a quotation.</p>
+</div></section>
+
+<section class="portal" id="portal"><div class="container">
+<div class="section-head"><h2>MDA Client Portal</h2><p>Register or sign in to access your client account and request a quotation for one or more services.</p></div>
+<div class="portal-layout">
+<div class="portal-card"><h3>Register as a new client</h3>
+<form id="mdaRegisterForm">
+<div class="field"><label for="regName">Full name / Company name</label><input id="regName" name="full_name" autocomplete="name" required></div>
+<div class="field"><label for="regEmail">Email address</label><input id="regEmail" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="regPhone">Phone / WhatsApp number</label><input id="regPhone" name="phone" autocomplete="tel" required></div>
+<div class="field"><label for="regPassword">Create password</label><input id="regPassword" name="password" type="password" minlength="8" autocomplete="new-password" required></div>
 <button class="btn btn-gold" type="submit" id="mdaRegisterBtn">Register as MDA Client</button>
-</form>
-<div id="registerMessage" class="portal-message" role="status" aria-live="polite"></div>
-<p class="portal-help">After registering, check your email and click the confirmation link. You will be returned to this website.</p>
+<div id="registerMessage" class="message" role="status"></div>
+</form></div>
+<div class="portal-card"><h3>Existing client login</h3>
+<form id="mdaLoginForm">
+<div class="field"><label for="loginEmail">Email address</label><input id="loginEmail" type="email" autocomplete="email" required></div>
+<div class="field"><label for="loginPassword">Password</label><input id="loginPassword" type="password" autocomplete="current-password" required></div>
+<button class="btn btn-navy" type="submit" id="mdaLoginBtn">Client Login</button>
+<div id="loginMessage" class="message" role="status"></div>
+</form></div>
 </div>
-<div>
-<h3>Already registered? Sign in</h3>
-<form id="mdaLoginForm" class="portal-form">
-<div><label for="loginEmail">Email address</label><input id="loginEmail" name="email" type="email" autocomplete="username" required placeholder="Enter your email"></div>
-<div><label for="loginPassword">Password</label><input id="loginPassword" name="password" type="password" autocomplete="current-password" required placeholder="Enter your password"></div>
-<button class="btn btn-gold" type="submit" id="mdaLoginBtn">Client Login</button>
-</form>
-<div id="loginMessage" class="portal-message" role="status" aria-live="polite"></div>
-<p class="portal-help">Use the email address and password you registered with.</p>
+
+<div class="dashboard" id="mdaDashboard">
+<div class="portal-card">
+<div class="dashboard-head"><div><h3 style="margin:0">Welcome to your MDA account</h3><div class="client-number">Client number: <strong id="mdaClientNumber">Loading...</strong></div></div><button class="btn btn-outline" style="background:#fff;color:#15233a;border-color:#cbd5e1" type="button" id="mdaLogoutBtn">Sign out</button></div>
+<p id="mdaClientWelcome" style="color:#64748b;font-size:14px;margin:8px 0 0"></p>
 </div>
-</div>
-<div id="mdaDashboard" class="portal-dashboard">
-<div class="note"><b>Welcome back to Motion Digital &amp; Accounts Services!</b><br>Your account is signed in.</div>
-<h3 style="margin-top:18px">Your MDA client number</h3>
-<div id="mdaClientNumber" class="portal-number">Loading...</div>
-<p id="mdaClientDetails" class="portal-help"></p>
-<div class="quote-area">
-<h3>Request an automatic quotation</h3>
-<p class="portal-help">Choose a service to receive an indicative quotation using the starting prices published on this website. Complex or custom work will be marked for MDA review.</p>
-<form id="mdaQuoteForm" class="quote-form">
-<div class="wide"><label>Select the services you need</label><p class="quote-small">Select one or more services. Enter the quantity for each selected service.</p><div id="quoteServiceOptions" class="quote-service-grid"></div></div>
-<div><label for="quoteCurrency">Quotation currency</label><select id="quoteCurrency" required><option value="USD">USD (US dollars)</option><option value="ZiG">ZiG (Zimbabwe Gold)</option></select><p class="quote-small" id="quoteCurrencyNote">USD quotations calculate automatically using the prices shown.</p></div>
-<div class="wide"><button class="btn btn-gold" type="submit" id="mdaQuoteBtn">Generate my quotation</button></div>
-</form>
-<div id="quoteMessage" class="portal-message" role="status" aria-live="polite"></div>
-<h3 style="margin-top:22px">My quotations</h3>
-<div id="mdaQuoteList" class="quote-list"><p class="quote-empty">Sign in to view your quotations.</p></div>
-</div>
-<button class="btn btn-outline" type="button" id="mdaLogoutBtn" style="background:var(--navy);color:#fff;margin-top:18px">Sign out</button>
+
+<div class="portal-layout" style="margin-top:18px">
+<div class="portal-card"><h3>Create a quotation</h3>
+<p style="font-size:13px;color:#64748b;margin-top:-8px">Select the services you require, enter quantities and choose your preferred currency.</p>
+<form id="mdaQuoteForm">
+<div class="field"><label for="quoteCurrency">Quotation currency</label><select id="quoteCurrency" required><option value="USD">USD (US Dollar)</option><option value="ZiG">ZiG (Zimbabwe Gold)</option></select></div>
+<div class="field"><label>Select services and quantities</label><div class="quote-service-grid" id="quoteServiceGrid"></div></div>
+<div class="field"><label for="quoteExtra">Additional instructions (optional)</label><textarea id="quoteExtra" placeholder="Add any important details about your request."></textarea></div>
+<button class="btn btn-gold" type="submit" id="mdaQuoteBtn">Generate quotation</button>
+<div id="quoteMessage" class="message" role="status"></div>
+</form></div>
+<div class="portal-card"><h3>Your quotations</h3><p style="font-size:13px;color:#64748b;margin-top:-8px">View and print quotations generated under your client account.</p><div id="mdaQuoteList" class="quote-list"><p class="quote-empty">Your quotations will appear here after login.</p></div></div>
 </div>
 </div>
 </div></section>
 
-<section id="contact"><div class="container"><div class="section-head"><div class="kicker">Get in touch</div><h2>Let's discuss what you need</h2><p>We welcome enquiries from Mutare and elsewhere in Zimbabwe.</p></div>
-<div class="contact-grid"><div class="contact-panel"><h3>Motion Digital &amp; Accounts Services</h3><p>Your documents. Our expertise. Your success.</p>
-<div class="contact-line"><b>WhatsApp</b><a href="https://wa.me/263788915666" target="_blank" rel="noopener">+263 788 915 666</a></div>
-<div class="contact-line"><b>Phone calls</b><a href="tel:+263788915666">+263 788 915 666</a></div>
-<div class="contact-line"><b>Email</b><a href="mailto:motionchips1@gmail.com">motionchips1@gmail.com</a></div>
-<div class="contact-line"><b>Location</b>Mutare, Zimbabwe</div>
-<div class="actions"><a class="btn btn-whatsapp" href="https://wa.me/263788915666" target="_blank" rel="noopener">WhatsApp us</a><a class="btn btn-email" href="mailto:motionchips1@gmail.com">Email us</a><a class="btn btn-call" href="tel:+263788915666">Call us</a></div>
-</div><div>
-<form id="enquiryForm">
-<div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Enter your name"></div>
-<div><label for="service">Service you are interested in</label><select id="service" name="service"><option>CV / document services</option><option>Research support</option><option>Accounting / bookkeeping</option><option>Business / administration</option><option>Other enquiry</option></select></div>
-<div><label for="message">How can we help?</label><textarea id="message" name="message" required placeholder="Briefly describe what you need..."></textarea></div>
-<div class="contact-actions contact-actions-stacked">
-<button class="btn btn-gold" type="button" id="sendCall">Send enquiry via Direct Call</button>
-<button class="btn btn-gold" type="button" id="sendWhatsApp">Send enquiry via WhatsApp</button>
-<button class="btn btn-gold" type="button" id="sendEmail">Send enquiry via Email</button>
+<section id="contact"><div class="container">
+<div class="section-head"><h2>Contact Motion Digital & Accounts Services</h2><p>Get in touch to discuss your requirements or request assistance.</p></div>
+<div class="contact-grid">
+<div class="info-card"><h3>Contact details</h3><p><strong>Location:</strong> Mutare, Zimbabwe</p><p><strong>Phone / WhatsApp:</strong> +263 788 915 666</p><p><strong>Email:</strong> motionchips1@gmail.com</p><p><strong>Alternative email:</strong> privacy30@atomicmail.io</p>
+<div class="contact-actions"><a class="btn btn-navy" id="sendCall" href="tel:+263788915666">Direct Call</a><a class="btn btn-gold" id="sendWhatsApp" href="https://wa.me/263788915666">WhatsApp</a><a class="btn btn-navy" id="sendEmail" href="mailto:motionchips1@gmail.com">Email</a></div>
 </div>
-<div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
-<p class="small">Direct Call opens your phone dialler. WhatsApp opens a prepared message. Email opens your email app with the enquiry ready to send. This website does not store enquiries or send emails automatically.</p>
-</form></div></div></div></section>
+<div class="info-card"><h3>Send an enquiry</h3><form id="enquiryForm"><div class="form-grid">
+<div class="field"><label for="enquiryName">Your name</label><input id="enquiryName" required></div>
+<div class="field"><label for="enquiryService">Service required</label><select id="enquiryService" required><option value="">Choose a service</option><option>CV and document preparation</option><option>Research and assignment support</option><option>Accounting and bookkeeping</option><option>Website and digital services</option><option>Business and administrative support</option><option>Other service</option></select></div>
+<div class="field full"><label for="enquiryMessage">Your message</label><textarea id="enquiryMessage" required placeholder="Tell us briefly what you need."></textarea></div>
+</div><div class="contact-actions"><button class="btn btn-gold" type="button" id="enquiryWhatsApp">Send enquiry via WhatsApp</button><button class="btn btn-navy" type="button" id="enquiryEmail">Send enquiry via Email</button><button class="btn btn-navy" type="button" id="enquiryCall">Direct Call</button></div></form></div>
+</div></div></section>
 </main>
-<footer><div class="container foot"><span>© <span id="year"></span> Motion Digital &amp; Accounts Services</span><span>Mutare, Zimbabwe · Your documents. Our expertise. Your success.</span></div></footer>
+<footer><div class="container">© <span id="year"></span> <strong>Motion Digital & Accounts Services</strong>. All rights reserved. | Mutare, Zimbabwe</div></footer>
+</div>
+
 <script>
-const menuBtn=document.getElementById('menuBtn');
-const nav=document.getElementById('navLinks');
-menuBtn.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(opened));});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
-document.getElementById('year').textContent=new Date().getFullYear();
+const byId = id => document.getElementById(id);
+byId('year').textContent = new Date().getFullYear();
+byId('menuToggle').addEventListener('click',()=>byId('mainNav').classList.toggle('open'));
+document.querySelectorAll('#mainNav a').forEach(a=>a.addEventListener('click',()=>byId('mainNav').classList.remove('open')));
+
 function getEnquiry(){
-const name=document.getElementById('name').value.trim();
-const service=document.getElementById('service').value;
-const message=document.getElementById('message').value.trim();
-const status=document.getElementById('formStatus');
-if(!name||!message){status.style.display='block';status.textContent='Please enter your name and enquiry before continuing.';return null;}
-return `Hello Motion Digital & Accounts Services. My name is ${name}. I am enquiring about: ${service}. Details: ${message}`;
+ const name=byId('enquiryName').value.trim();
+ const service=byId('enquiryService').value;
+ const message=byId('enquiryMessage').value.trim();
+ if(!name||!service||!message){alert('Please complete your name, service and message.');return null;}
+ return `Hello Motion Digital & Accounts Services.\nMy name is ${name}.\nService required: ${service}.\nMessage: ${message}`;
 }
-function whatsappEnquiry(text){
-const url='https://wa.me/263788915666?text='+encodeURIComponent(text);
-window.open(url,'_blank','noopener');
-}
-function emailEnquiry(text){
-const subject=encodeURIComponent('Website enquiry - Motion Digital & Accounts Services');
-const body=encodeURIComponent(text);
-window.location.href='mailto:motionchips1@gmail.com?subject='+subject+'&body='+body;
-}
-document.getElementById('sendCall').addEventListener('click',()=>{
-const text=getEnquiry();if(!text)return;
-const status=document.getElementById('formStatus');
-status.style.display='block';
-status.textContent='Your phone dialler will open. Call us on +263 788 915 666 and explain your enquiry.';
-window.location.href='tel:+263788915666';
-});
-document.getElementById('sendWhatsApp').addEventListener('click',()=>{
-const text=getEnquiry();if(!text)return;
-const status=document.getElementById('formStatus');
-status.style.display='block';
-status.textContent='Your WhatsApp message is ready. Review it and tap Send in WhatsApp.';
-whatsappEnquiry(text);
-});
-document.getElementById('sendEmail').addEventListener('click',()=>{
-const text=getEnquiry();if(!text)return;
-const status=document.getElementById('formStatus');
-status.style.display='block';
-status.textContent='Your email is ready. Review it and tap Send in your email app.';
-emailEnquiry(text);
-});
+byId('enquiryWhatsApp').addEventListener('click',()=>{const m=getEnquiry();if(m)window.open('https://wa.me/263788915666?text='+encodeURIComponent(m),'_blank','noopener');});
+byId('enquiryEmail').addEventListener('click',()=>{const m=getEnquiry();if(m)window.location.href='mailto:motionchips1@gmail.com?subject='+encodeURIComponent('MDA Service Enquiry')+'&body='+encodeURIComponent(m);});
+byId('enquiryCall').addEventListener('click',()=>{window.location.href='tel:+263788915666';});
 </script>
-// Updated quotation history: displays subtotal, discount and final total.
-async function loadMdaQuotes(){
- const list=byId('mdaQuoteList');
- if(!currentMdaUser||!list)return;
 
- list.innerHTML='<p class="quote-empty">Loading your quotations...</p>';
+<script type="module">
+import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 
- const {data,error}=await mdaSupabase
-  .from('mda_quotations')
-  .select('id,quote_number,service_name,description,quantity,unit_price,total_amount,currency,status,items,created_at')
-  .order('created_at',{ascending:false});
-
- if(error){
-  list.innerHTML='<p class="quote-empty">Quotation history is not available. Please contact MDA if this continues.</p>';
-  console.error('MDA quotations:',error.message);
-  return;
- }
-
- if(!data?.length){
-  list.innerHTML='<p class="quote-empty">You have not generated any quotations yet.</p>';
-  return;
- }
-
- list.innerHTML=data.map(q=>{
-  const currency=q.currency||'USD';
-  const items=Array.isArray(q.items)?q.items:[];
-  const total=Number(q.total_amount)||0;
-  const subtotal=items.reduce((sum,item)=>{
-   return sum+(Number(item.line_total)||0);
-  },0);
-  const discount=0;
-  const lines=items.length
-   ?'<ul class="quote-lines">'+items.map(item=>{
-      const qty=Number(item.quantity)||1;
-      const unit=Number(item.unit_price)||0;
-      const line=Number(item.line_total)||qty*unit;
-      return `<li>${escapeHtml(item.service_name||'Service')} — ${qty} × ${money(unit,currency)} = <b>${money(line,currency)}</b></li>`;
-     }).join('')+'</ul>'
-   :`<p>${escapeHtml(q.description||'')}</p>`;
-
-  const summary=currency==='USD'
-   ?`<div class="mda-quote-summary">
-       <div><span>Subtotal</span><b>${money(subtotal,currency)}</b></div>
-       <div><span>Discount</span><b>${money(discount,currency)}</b></div>
-       <div class="mda-final-total"><span>Final total</span><strong>${money(total,currency)}</strong></div>
-     </div>`
-   :`<div class="mda-quote-summary">
-       <div><span>Subtotal</span><b>To be confirmed</b></div>
-       <div><span>Discount</span><b>To be confirmed</b></div>
-       <div class="mda-final-total"><span>Final total</span><strong>Pending MDA confirmation</strong></div>
-     </div>`;
-
-  return `<article class="quote-item" id="quote-${escapeHtml(q.id)}">
-    <div class="quote-top">
-      <div>
-        <div class="quote-number">${escapeHtml(q.quote_number||'')}</div>
-        <b>${escapeHtml(q.service_name||'MDA Services')}</b>
-      </div>
-      <div class="quote-total">${currency==='USD'?money(total,currency):'Pending'}</div>
-    </div>
-    ${lines}
-    ${summary}
-    <div class="quote-small">
-      Currency: ${escapeHtml(currency)} · Status: ${escapeHtml(q.status||'Pending')} · ${new Date(q.created_at).toLocaleDateString()}
-    </div>
-    <div class="quote-actions">
-      <button class="btn btn-gold" type="button" onclick="window.printMdaQuote('${String(q.id).replace(/'/g,'')}')">Download / Print PDF</button>
-    </div>
-  </article>`;
- }).join('');
-}
-
-// Styling for the quotation totals and print view.
-const mdaQuoteStyle=document.createElement('style');
-mdaQuoteStyle.textContent=`
- .mda-quote-summary{
-  margin:18px 0 8px auto;
-  max-width:360px;
-  border-top:1px solid #dce3ec;
-  padding-top:10px;
- }
- .mda-quote-summary>div{
-  display:flex;
-  justify-content:space-between;
-  gap:18px;
-  padding:6px 0;
-  color:#526176;
- }
- .mda-quote-summary b{color:#17243a}
- .mda-quote-summary .mda-final-total{
-  border-top:2px solid #d6ad55;
-  margin-top:7px;
-  padding-top:12px;
-  color:#0b1b35;
-  font-size:17px;
- }
- .mda-quote-summary .mda-final-total strong{
-  color:#946c23;
-  text-align:right;
- }
- @media print{
-  .mda-quote-summary{max-width:360px}
-  .quote-actions{display:none!important}
- }
-`;
-document.head.appendChild(mdaQuoteStyle);
-
-// Print a quotation with the MDA brand and its full price breakdown.
-window.printMdaQuote=(id)=>{
- const node=byId('quote-'+id);
- if(!node)return;
-
- const quote=node.cloneNode(true);
- quote.querySelector('.quote-actions')?.remove();
-
- const clientName=byId('mdaClientDetails')?.textContent||currentMdaUser?.email||'MDA Client';
- const w=window.open('','_blank');
-
- if(!w){
-  alert('Please allow pop-ups to print or save your quotation as PDF.');
-  return;
- }
-
- w.document.open();
- w.document.write(`<!doctype html>
- <html lang="en">
- <head>
- <meta charset="utf-8">
- <meta name="viewport" content="width=device-width,initial-scale=1">
- <title>MDA Quotation</title>
- <style>
- *{box-sizing:border-box}
- body{
-  font-family:Arial,Helvetica,sans-serif;
-  color:#17243a;
-  margin:0;
-  background:#fff;
-  padding:30px;
- }
- .sheet{max-width:850px;margin:auto;position:relative}
- .brandhead{
-  text-align:center;
-  border-bottom:4px solid #d6ad55;
-  padding:12px 0 18px;
-  position:relative;
- }
- .brandmark{
-  width:76px;height:76px;
-  display:grid;place-items:center;
-  margin:0 auto 10px;
-  border:4px solid #d6ad55;
-  border-radius:18px;
-  color:#0b1b35;
-  font-size:48px;
-  font-weight:900;
- }
- .brandhead h1{
-  font-size:22px;
-  color:#0b1b35;
-  margin:6px 0;
- }
- .tagline{font-style:italic;color:#64748b;margin:4px 0}
- .doc-title{
-  display:flex;justify-content:space-between;
-  align-items:center;gap:16px;margin:25px 0 16px;
- }
- .doc-title h2{color:#0b1b35;font-size:25px;margin:0}
- .ref{font-weight:bold;color:#946c23}
- .details{
-  display:grid;grid-template-columns:1fr 1fr;gap:10px;
-  background:#f7f8fb;border:1px solid #e3e8ef;
-  border-radius:9px;padding:15px;margin-bottom:18px;
- }
- .details b{
-  display:block;color:#64748b;font-size:11px;
-  text-transform:uppercase;letter-spacing:.6px;margin-bottom:3px;
- }
- .quote-item{border:1px solid #dce3ec;border-radius:10px;padding:20px}
- .quote-top{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
- .quote-number{font-weight:900;color:#946c23;margin-bottom:6px}
- .quote-top b{font-size:18px;color:#0b1b35}
- .quote-total{font-size:23px;font-weight:900;color:#0b1b35}
- .quote-lines{line-height:1.8}
- .quote-item p{line-height:1.55;white-space:pre-wrap}
- .mda-quote-summary{
-  margin:18px 0 8px auto;max-width:360px;
-  border-top:1px solid #dce3ec;padding-top:10px;
- }
- .mda-quote-summary>div{
-  display:flex;justify-content:space-between;gap:18px;padding:6px 0;
- }
- .mda-quote-summary .mda-final-total{
-  border-top:2px solid #d6ad55;margin-top:7px;
-  padding-top:12px;font-size:17px;font-weight:bold;
- }
- .mda-quote-summary .mda-final-total strong{color:#946c23}
- .quote-small{
-  font-size:12px;color:#64748b;border-top:1px solid #e5eaf1;
-  padding-top:12px;margin-top:14px;
- }
- .terms{
-  margin-top:22px;padding:16px;background:#fff8e9;
-  border-left:4px solid #d6ad55;border-radius:6px;
-  font-size:12px;line-height:1.7;
- }
- .footer{
-  margin-top:25px;padding-top:13px;border-top:1px solid #dce3ec;
-  text-align:center;font-size:11px;color:#64748b;line-height:1.8;
- }
- .watermark{
-  position:fixed;z-index:-1;top:38%;left:0;right:0;
-  text-align:center;font-size:130px;font-weight:900;
-  color:rgba(11,27,53,.035);transform:rotate(-25deg);
- }
- @media print{body{padding:12mm}.sheet{max-width:none}}
- @media(max-width:560px){
-  body{padding:16px}.details{grid-template-columns:1fr}
-  .doc-title{align-items:flex-start;flex-direction:column}
- }
- </style>
- </head>
- <body>
- <main class="sheet">
- <div class="watermark">MDA</div>
- <header class="brandhead">
-  <div class="brandmark">M</div>
-  <h1>MOTION DIGITAL &amp; ACCOUNTS SERVICES</h1>
-  <p class="tagline">Your documents. Our expertise. Your success.</p>
- </header>
- <div class="doc-title">
-  <h2>QUOTATION</h2>
-  <div class="ref">${quote.querySelector('.quote-number')?.textContent||''}</div>
- </div>
- <section class="details">
-  <div><b>Prepared for</b>${escapeHtml(clientName)}</div>
-  <div><b>Date issued</b>${new Date().toLocaleDateString()}</div>
-  <div><b>Business location</b>Mutare, Zimbabwe</div>
-  <div><b>Contact</b>+263 788 915 666</div>
- </section>
- ${quote.outerHTML}
- <section class="terms">
-  <b>Quotation notes and terms</b><br>
-  1. This quotation is based on the services and quantities selected by the client.<br>
-  2. Prices marked for confirmation will be confirmed by MDA before work begins.<br>
-  3. Work will commence after the quotation is accepted and any agreed deposit is received.<br>
-  4. Work outside the agreed scope may attract additional charges, subject to client approval.<br>
-  5. This quotation is subject to confirmation by Motion Digital &amp; Accounts Services.
- </section>
- <footer class="footer">
-  Mutare, Zimbabwe | WhatsApp: +263 788 915 666<br>
-  privacy30@atomicmail.io | motionchips1@gmail.com<br>
-  Thank you for choosing Motion Digital &amp; Accounts Services.
- </footer>
- </main>
- <script>
- window.onload=()=>setTimeout(()=>window.print(),350);
- <\/script>
- </body></html>`);
- w.document.close();
-};
-
-// Build the selectable quotation service list.
-function renderQuoteServiceOptions(){
- const host=byId('quoteServiceOptions');
- if(!host)return;
-
- host.innerHTML=quoteCatalog.map(s=>`
-  <div class="quote-service-option">
-   <input type="checkbox" id="service-${s.key}" value="${s.key}" class="quote-service-check">
-   <label for="service-${s.key}">
-    ${escapeHtml(s.label)}
-    <span class="service-price">
-     ${s.price===null?'Price to be confirmed':`From US$${Number(s.price).toFixed(2)} / ${escapeHtml(s.unit)}`}
-    </span>
-   </label>
-   <input type="number" min="1" max="500" value="1"
-    aria-label="Quantity for ${escapeHtml(s.label)}"
-    class="quote-service-qty" data-service="${s.key}" disabled>
-  </div>`).join('');
-
- host.querySelectorAll('.quote-service-check').forEach(cb=>{
-  cb.addEventListener('change',()=>{
-   const qty=host.querySelector(`[data-service="${cb.value}"]`);
-   if(qty)qty.disabled=!cb.checked;
-  });
- });
-}
-
-renderQuoteServiceOptions();
-
-byId('quoteCurrency').addEventListener('change',()=>{
- byId('quoteCurrencyNote').textContent=
-  byId('quoteCurrency').value==='USD'
-   ?'USD quotations calculate automatically using the prices shown.'
-   :'ZiG quotations are recorded and sent for MDA price confirmation; no exchange rate is guessed.';
+const SUPABASE_URL = 'https://quvudoqvodezpwcveoos.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_publishable_hVLiFwo0TixpCC7qOYeYyA_ieaud3Ek';
+const mdaSupabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, {
+ auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}
 });
 
-// Submit a multi-service quotation request.
-byId('mdaQuoteForm').addEventListener('submit',async(event)=>{
- event.preventDefault();
+let currentMdaUser = null;
+const mdaLogo = 'data:image/webp;base64,LOGO_IMAGE_DATA_PLACEHOLDER';
 
- if(!currentMdaUser){
-  showPortalMessage('quoteMessage','Please sign in before generating a quotation.','error');
-  return;
- }
+function showPortalMessage(id,text,type='info'){
+ const el=byId(id);el.textContent=text;el.className='message '+type;
+}
+function setBusy(id,busy,busyText,normalText){
+ const b=byId(id);b.disabled=busy;b.textContent=busy?busyText:normalText;
+}
+function escapeHtml(value){
+ return String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function money(amount,currency){
+ if(amount===null||amount===undefined||amount==='')return 'To be confirmed';
+ const n=Number(amount);
+ if(!Number.isFinite(n))return 'To be confirmed';
+ return currency==='USD'?'US$'+n.toFixed(2):'ZiG '+n.toFixed(2);
+}
 
- const selected=[...document.querySelectorAll('.quote-service-check:checked')].map(cb=>{
-  const item=quoteCatalog.find(x=>x.key===cb.value);
-  const quantity=Number(document.querySelector(`[data-service="${cb.value}"]`).value);
-  return {service_key:item.key,quantity};
- });
+// Add the actual business logo to the header, watermark and printed quotations.
+document.querySelector('.brand .logo').outerHTML=`<img class="brand-logo" src="${mdaLogo}" alt="Motion Digital & Accounts Services logo">`;
+byId('mdaSiteWatermark').innerHTML=`<img src="${mdaLogo}" alt="">`;
 
- if(!selected.length){
-  showPortalMessage('quoteMessage','Please select at least one service.','error');
-  return;
- }
+const services = [
+ ['cv_edit','CV editing','CV',1],['cv_prepare','CV preparation','CV',3],
+ ['cover_letter','Cover letter','letter',1],['cv_cover','CV and cover letter package','package',4],
+ ['typing_page','Typing','page',1],['formatting','Document formatting','page',2.5],
+ ['proofreading','Proofreading','page',2],['business_letter','Business letter','letter',5],
+ ['invoice','Invoice preparation','document',1],['business_profile','Business profile','profile',5],
+ ['proposal','Business proposal','proposal',40],['topic_guidance','Research topic guidance','session',3],
+ ['proposal_feedback','Research proposal feedback','proposal',5],['questionnaire_review','Questionnaire review','questionnaire',5],
+ ['research_report','Research report writing','hour',15],['academic_formatting','Academic formatting','document',5],
+ ['assignment_support','Assignment support','hour',8],['data_entry','Data entry','hour',2],
+ ['excel_analysis','Excel analysis','task',5],['spss_support','SPSS support','analysis',10],
+ ['website_basic','Basic website design','website',150],['website_business','Business website design','website',250],
+ ['website_advanced','Advanced website design','website',400],['website_maintenance','Website maintenance','month',20],
+ ['website_update','Website update','update',10],['email_setup','Business email setup','setup',15],
+ ['digital_profile','Digital business profile','profile',20],['social_artwork','Social media artwork','design',10],
+ ['cashbook','Cashbook setup','setup',3],['bank_reconciliation','Bank reconciliation','account',3],
+ ['bookkeeping','Bookkeeping','hour',5],['budget','Budget preparation','budget',5],
+ ['cashflow','Cash flow forecast','forecast',10],['payroll','Payroll support','payroll run',5],
+ ['business_records','Business records management','month',20],['financial_reports','Financial reports','report',25],
+ ['admin_support','Administrative support','hour',10],['financial_consultation','Financial consultation','hour',20],
+ ['custom','Other / custom service','item',null]
+];
 
- if(selected.some(x=>!Number.isInteger(x.quantity)||x.quantity<1||x.quantity>500)){
-  showPortalMessage('quoteMessage','Each selected service must have a quantity between 1 and 500.','error');
-  return;
- }
+function renderServiceOptions(){
+ byId('quoteServiceGrid').innerHTML=services.map(s=>`
+ <div class="quote-service-option">
+ <input type="checkbox" id="svc_${s[0]}" value="${s[0]}" aria-label="Select ${escapeHtml(s[1])}">
+ <label for="svc_${s[0]}">${escapeHtml(s[1])}<span class="service-price">${s[3]===null?'Price to be confirmed':`US$${Number(s[3]).toFixed(2)} / ${escapeHtml(s[2])}`}</span></label>
+ <input type="number" min="1" step="1" value="1" id="qty_${s[0]}" aria-label="Quantity for ${escapeHtml(s[1])}">
+ </div>`).join('');
+}
+renderServiceOptions();
 
- const currency=byId('quoteCurrency').value;
- setBusy('mdaQuoteBtn',true,'Generating quotation...','Generate my quotation');
- showPortalMessage('quoteMessage','Creating your quotation securely...','info');
-
+function setDashboardVisible(visible){
+ byId('mdaDashboard').style.display=visible?'block':'none';
+}
+async function loadMdaProfile(user){
+ currentMdaUser=user;
+ showPortalMessage('loginMessage','Loading your client profile...','info');
  try{
-  const {data,error}=await mdaSupabase.rpc(
-   'mda_create_multi_quotation',
-   {p_items:selected,p_currency:currency}
-  );
-
+  const {data:profile,error}=await mdaSupabase.from('client_profiles')
+   .select('client_number, full_name, email, phone')
+   .eq('id',user.id).maybeSingle();
   if(error)throw error;
-
-  const quote=Array.isArray(data)?data[0]:data;
-
-  showPortalMessage(
-   'quoteMessage',
-   `Quotation ${quote.quote_number} created. ${
-    currency==='ZiG'
-     ?'MDA will confirm the ZiG prices before work begins.'
-     :'Your indicative total is '+money(quote.total_amount,currency)+'.'
-   }`,
-   'success'
-  );
-
-  document.querySelectorAll('.quote-service-check').forEach(cb=>cb.checked=false);
-  document.querySelectorAll('.quote-service-qty').forEach(q=>{
-   q.value='1';
-   q.disabled=true;
-  });
-
-  byId('quoteCurrency').value='USD';
-  byId('quoteCurrencyNote').textContent='USD quotations calculate automatically using the prices shown.';
+  if(!profile){
+   showPortalMessage('loginMessage','Your client profile could not be found. Please contact MDA for assistance.','error');
+   setDashboardVisible(false);return;
+  }
+  byId('mdaClientNumber').textContent=profile.client_number||'Pending';
+  byId('mdaClientWelcome').textContent=`Welcome, ${profile.full_name||user.email}. You can now request quotations and view your quotation history.`;
+  setDashboardVisible(true);
+  showPortalMessage('loginMessage','You are signed in successfully.','success');
   await loadMdaQuotes();
-
  }catch(error){
-  showPortalMessage('quoteMessage',error.message||'Could not create quotation. Please try again.','error');
- }finally{
-  setBusy('mdaQuoteBtn',false,'Generating quotation...','Generate my quotation');
+  showPortalMessage('loginMessage','Could not retrieve your client profile: '+(error.message||'Unknown error'),'error');
+  setDashboardVisible(false);
  }
-});
+}
 
-// Client registration.
-byId('mdaRegisterForm').addEventListener('submit',async(event)=>{
+byId('mdaRegisterForm').addEventListener('submit',async event=>{
  event.preventDefault();
-
- const full_name=byId('regFullName').value.trim();
- const phone=byId('regPhone').value.trim();
+ const full_name=byId('regName').value.trim();
  const email=byId('regEmail').value.trim();
+ const phone=byId('regPhone').value.trim();
  const password=byId('regPassword').value;
-
- if(!full_name||!phone||!email||!password){
-  showPortalMessage('registerMessage','Please complete all registration fields.','error');
-  return;
+ if(!full_name||!email||!phone||!password){
+  showPortalMessage('registerMessage','Please complete all registration fields.','error');return;
  }
-
  if(password.length<8){
-  showPortalMessage('registerMessage','Your password must contain at least 8 characters.','error');
-  return;
+  showPortalMessage('registerMessage','Your password must contain at least 8 characters.','error');return;
  }
-
  setBusy('mdaRegisterBtn',true,'Registering...','Register as MDA Client');
- showPortalMessage('registerMessage','Submitting your registration...','info');
-
+ showPortalMessage('registerMessage','Creating your MDA client account...','info');
  try{
   const {data,error}=await mdaSupabase.auth.signUp({
-   email,
-   password,
+   email,password,
    options:{
     data:{full_name,phone},
     emailRedirectTo:window.location.origin+window.location.pathname
    }
   });
-
   if(error)throw error;
-
   if(data.session&&data.user){
-   showPortalMessage('registerMessage','Registration successful. Your account is signed in.','success');
    await loadMdaProfile(data.user);
+   showPortalMessage('registerMessage','Registration successful. Your MDA client account has been created.','success');
   }else{
-   showPortalMessage(
-    'registerMessage',
-    'Registration received. Please open the confirmation email sent to '+email+'. After confirming, return to this website and sign in.',
-    'success'
-   );
+   showPortalMessage('registerMessage','Registration received. Please check your email and click the confirmation link. You can then return to this website and sign in.','success');
   }
-
-  byId('mdaRegisterForm').reset();
-
  }catch(error){
   showPortalMessage('registerMessage',error.message||'Registration failed. Please try again.','error');
  }finally{
@@ -624,29 +281,19 @@ byId('mdaRegisterForm').addEventListener('submit',async(event)=>{
  }
 });
 
-// Client login.
-byId('mdaLoginForm').addEventListener('submit',async(event)=>{
+byId('mdaLoginForm').addEventListener('submit',async event=>{
  event.preventDefault();
-
  const email=byId('loginEmail').value.trim();
  const password=byId('loginPassword').value;
-
- if(!email||!password){
-  showPortalMessage('loginMessage','Please enter your email address and password.','error');
-  return;
- }
-
+ if(!email||!password){showPortalMessage('loginMessage','Please enter your email and password.','error');return;}
  setBusy('mdaLoginBtn',true,'Signing in...','Client Login');
  showPortalMessage('loginMessage','Checking your login details...','info');
-
  try{
   const {data,error}=await mdaSupabase.auth.signInWithPassword({email,password});
   if(error)throw error;
-
   showPortalMessage('loginMessage','Login successful. Your client account is open below.','success');
   await loadMdaProfile(data.user);
   byId('mdaDashboard').scrollIntoView({behavior:'smooth',block:'nearest'});
-
  }catch(error){
   showPortalMessage('loginMessage',error.message||'Login failed. Please check your email and password.','error');
  }finally{
@@ -654,28 +301,96 @@ byId('mdaLoginForm').addEventListener('submit',async(event)=>{
  }
 });
 
-// Client logout.
+function selectedQuoteItems(){
+ const selected=[];
+ for(const s of services){
+  const check=byId('svc_'+s[0]);
+  if(!check||!check.checked)continue;
+  const quantity=Number(byId('qty_'+s[0]).value);
+  if(!Number.isInteger(quantity)||quantity<1)throw new Error(`Enter a valid quantity for ${s[1]}.`);
+  selected.push({service_code:s[0],quantity});
+ }
+ if(!selected.length)throw new Error('Please select at least one service.');
+ return selected;
+}
+
+byId('mdaQuoteForm').addEventListener('submit',async event=>{
+ event.preventDefault();
+ if(!currentMdaUser){showPortalMessage('quoteMessage','Please sign in before generating a quotation.','error');return;}
+ setBusy('mdaQuoteBtn',true,'Generating quotation...','Generate quotation');
+ showPortalMessage('quoteMessage','Preparing your quotation...','info');
+ try{
+  const selected=selectedQuoteItems();
+  const currency=byId('quoteCurrency').value;
+  const extra=byId('quoteExtra').value.trim();
+  const {data,error}=await mdaSupabase.rpc('mda_create_multi_quotation',{
+   p_items:selected,p_currency:currency
+  });
+  if(error)throw error;
+  showPortalMessage('quoteMessage','Your quotation has been generated successfully.','success');
+  if(extra)showPortalMessage('quoteMessage','Your quotation has been generated. Please contact MDA with your additional instructions: '+extra,'success');
+  await loadMdaQuotes();
+ }catch(error){
+  showPortalMessage('quoteMessage',error.message||'Could not generate your quotation. Please try again.','error');
+ }finally{
+  setBusy('mdaQuoteBtn',false,'Generating quotation...','Generate quotation');
+ }
+});
+
+async function loadMdaQuotes(){
+ if(!currentMdaUser)return;
+ byId('mdaQuoteList').innerHTML='<p class="quote-empty">Loading your quotations...</p>';
+ try{
+  const {data:quotes,error}=await mdaSupabase.from('mda_quotations')
+   .select('id,quote_number,service_name,description,quantity,unit_price,total_amount,currency,status,items,created_at')
+   .order('created_at',{ascending:false});
+  if(error)throw error;
+  if(!quotes||!quotes.length){
+   byId('mdaQuoteList').innerHTML='<p class="quote-empty">You do not have any quotations yet. Select your services and generate your first quotation.</p>';return;
+  }
+  byId('mdaQuoteList').innerHTML=quotes.map(q=>{
+   const currency=q.currency||'USD';
+   const items=Array.isArray(q.items)?q.items:[];
+   const lines=items.length?`<ul class="quote-lines">${items.map(item=>`<li>${escapeHtml(item.service_name||item.description||'Service')} — Qty: ${escapeHtml(item.quantity??1)} × ${money(item.unit_price,currency)} = ${money(item.line_total,currency)}</li>`).join('')}</ul>`:`<p>${escapeHtml(q.description||'Service quotation')}</p>`;
+   const subtotal=items.reduce((sum,item)=>sum+(Number(item.line_total)||0),0);
+   const subtotalText=currency==='USD'&&items.length?money(subtotal,currency):'To be confirmed';
+   return `<article class="quote-item" id="quote-${escapeHtml(q.id)}"><div class="quote-top"><div><div class="quote-number">${escapeHtml(q.quote_number)}</div><b>${escapeHtml(q.service_name)}</b></div><div class="quote-total">${money(q.total_amount,currency)}</div></div>${lines}<div class="quote-summary"><div><span>Subtotal</span><b>${subtotalText}</b></div><div class="grand"><span>Grand Total</span><b>${money(q.total_amount,currency)}</b></div></div><div class="quote-small">Currency: ${escapeHtml(currency)} · Status: ${escapeHtml(q.status)} · ${new Date(q.created_at).toLocaleDateString()}</div><div class="quote-actions"><button class="btn btn-gold" type="button" onclick="window.printMdaQuote('${String(q.id).replace(/'/g,'')}')">Download / Print PDF</button></div></article>`;
+  }).join('');
+ }catch(error){
+  byId('mdaQuoteList').innerHTML=`<p class="quote-empty">Could not load your quotations: ${escapeHtml(error.message||'Please try again.')}</p>`;
+ }
+}
+
+window.printMdaQuote=function(id){
+ const article=byId('quote-'+id);
+ if(!article)return;
+ const clone=article.cloneNode(true);
+ const actions=clone.querySelector('.quote-actions');
+ if(actions)actions.remove();
+ const printWindow=window.open('','_blank');
+ if(!printWindow){alert('Please allow pop-ups to print your quotation.');return;}
+ printWindow.document.write(`<!doctype html><html><head><title>MDA Quotation</title><meta name="viewport" content="width=device-width, initial-scale=1"><style>
+ body{font-family:Arial,sans-serif;color:#17243a;padding:35px;max-width:850px;margin:auto;position:relative}
+ body:before{content:"";position:fixed;inset:0;background:url("${mdaLogo}") center/55% no-repeat;opacity:.045;z-index:-1}
+ .head{display:flex;align-items:center;gap:16px;border-bottom:3px solid #d6ad55;padding-bottom:18px;margin-bottom:22px}
+ .head img{width:100px;height:75px;object-fit:contain}.head h1{font-size:22px;color:#0b1b35;margin:0}.head p{margin:4px 0;font-size:12px;color:#64748b}
+ .quote-item{border:1px solid #dce2ea;border-radius:10px;padding:22px}.quote-top{display:flex;justify-content:space-between;gap:15px}.quote-number{color:#8b641e;font-size:12px;font-weight:bold}.quote-total{font-size:21px;font-weight:bold;color:#0b1b35}.quote-lines{padding-left:20px}.quote-lines li{margin:8px 0}.quote-summary{border-top:1px solid #ddd;margin-top:15px;padding-top:12px}.quote-summary>div{display:flex;justify-content:space-between;margin:7px 0}.grand{font-weight:bold;font-size:17px;color:#0b1b35}.quote-small{font-size:12px;color:#64748b;margin-top:15px}.footer{margin-top:35px;border-top:1px solid #ddd;padding-top:12px;font-size:11px;color:#64748b}
+ @media print{body{padding:15px}.quote-item{break-inside:avoid}}
+ </style></head><body><div class="head"><img src="${mdaLogo}" alt="MDA Logo"><div><h1>Motion Digital & Accounts Services</h1><p>Your documents. Our expertise. Your success.</p><p>Mutare, Zimbabwe | +263 788 915 666</p><p>motionchips1@gmail.com</p></div></div>${clone.outerHTML}<div class="footer">Thank you for choosing Motion Digital & Accounts Services. This quotation is subject to confirmation and acceptance by MDA.</div><script>window.onload=()=>window.print();<\/script></body></html>`);
+ printWindow.document.close();
+};
+
 byId('mdaLogoutBtn').addEventListener('click',async()=>{
  const {error}=await mdaSupabase.auth.signOut();
-
- if(error){
-  showPortalMessage('loginMessage',error.message,'error');
-  return;
- }
-
+ if(error){showPortalMessage('loginMessage',error.message,'error');return;}
  byId('mdaDashboard').style.display='none';
  currentMdaUser=null;
  byId('mdaQuoteList').innerHTML='<p class="quote-empty">Sign in to view your quotations.</p>';
  showPortalMessage('loginMessage','You have signed out successfully.','success');
 });
 
-// Restore the client session after refresh or email confirmation.
 const {data:initialSession}=await mdaSupabase.auth.getSession();
-
-if(initialSession.session?.user){
- await loadMdaProfile(initialSession.session.user);
-}
-
+if(initialSession.session?.user)await loadMdaProfile(initialSession.session.user);
 mdaSupabase.auth.onAuthStateChange((event,session)=>{
  if(session?.user){
   Promise.resolve().then(()=>loadMdaProfile(session.user));
@@ -686,6 +401,5 @@ mdaSupabase.auth.onAuthStateChange((event,session)=>{
  }
 });
 </script>
-
 </body>
 </html>
